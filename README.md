@@ -56,7 +56,7 @@ Hellmet — драйвер, который позволяет использов
 
 - Google Pixel 7
 - Google Pixel 8 Pro
-- vivo iQOO Neo3
+- iQOO Neo3
 
 Совместимость с другими телефонами не гарантируется.
 
@@ -103,7 +103,7 @@ Hellmet не связан с Samsung, Meta или Oculus; все названи�
 
 **Install:** download the APK from [Releases](https://github.com/Steklorez/Hellmet/releases), install it, enable the accessibility service "HeadsetKeys", allow USB access on first insert. The proximity sensor between the lenses must be covered only for desk tests (without wearing the headset).
 
-**Tested on:** Pixel 7, Pixel 8 Pro, vivo iQOO Neo3.
+**Tested on:** Pixel 7, Pixel 8 Pro, iQOO Neo3.
 
 **Limits:** non-Samsung panels have full persistence (no strobing), so head motion can feel "rubbery"; roughly 60 of ~70 tested games show a VR picture, about 10 do not work; Oculus servers are gone, so online/store features do not work.
 
