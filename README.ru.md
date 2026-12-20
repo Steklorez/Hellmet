@@ -1,13 +1,19 @@
-# Hellmet
+<p align="center"><img src="assets/hellmet-logo.png" width="520" alt="Hellmet"></p>
+
+<h1 align="center">Hellmet</h1>
 
 [English](README.md) | **Русский**
 
 **Шлем Samsung Gear VR на телефонах не от Samsung: Pixel, iQOO и другие Android-устройства, без фирменного ПО Samsung.**
 
-[![Latest release](https://img.shields.io/github/v/release/Steklorez/Hellmet)](https://github.com/Steklorez/Hellmet/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/Steklorez/Hellmet?include_prereleases)](https://github.com/Steklorez/Hellmet/releases)
 [![Downloads](https://img.shields.io/github/downloads/Steklorez/Hellmet/total)](https://github.com/Steklorez/Hellmet/releases)
 
-### [⬇ Скачать Hellmet (APK)](https://github.com/Steklorez/Hellmet/releases/latest)
+### [⬇ Скачать Hellmet (APK)](https://github.com/Steklorez/Hellmet/releases)
+
+<p align="center"><img src="assets/overview.png" width="900" alt="Hellmet screenshots"></p>
+
+<p align="center"><sub>Как это работает: установите Hellmet → вставьте телефон в шлем → выбирайте игры взглядом и тачпадом → играйте в VR.</sub></p>
 
 Hellmet — драйвер, который позволяет использовать шлем **Samsung Gear VR SM-R324** на телефонах **не от Samsung** (Pixel, iQOO и других Android-устройствах). Для работы шлема на Samsung нужен фирменный набор программ Samsung/Oculus; Hellmet заменяет его собственной реализацией.
 
