@@ -1,112 +1,91 @@
 # Hellmet
 
-**Русский** | [English below](#english)
+**English** | [Русский](README.ru.md)
 
-**Шлем Samsung Gear VR на телефонах не от Samsung: Pixel, iQOO и другие Android-устройства, без фирменного ПО Samsung.**
+**Use a Samsung Gear VR (SM-R324) headset on Pixel and other non-Samsung Android phones, without any Samsung software.**
 
 [![Latest release](https://img.shields.io/github/v/release/Steklorez/Hellmet)](https://github.com/Steklorez/Hellmet/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Steklorez/Hellmet/total)](https://github.com/Steklorez/Hellmet/releases)
 
-### [⬇ Скачать Hellmet (APK)](https://github.com/Steklorez/Hellmet/releases/latest)
+### [⬇ Download Hellmet (APK)](https://github.com/Steklorez/Hellmet/releases/latest)
 
-<div align="center">
+Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on **non-Samsung Android phones** (Pixel, iQOO and other Android devices). On a Samsung phone the headset needs Samsung's own software stack plus the Oculus runtime; Hellmet replaces it with an independent implementation, so you can run **Gear VR on a Pixel** and other phones, and play old **Oculus Gear VR games** built on the **Oculus Mobile SDK (VrApi)**.
 
-![](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=90&section=header)
+> This is an independent, unofficial project. It is not affiliated with Samsung, Meta or Oculus.
 
-### ☕ Нравится Hellmet? Угостите автора кофе!
+## Features
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Donate-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/I3I0273OYI)
-[![Boosty](https://img.shields.io/badge/Boosty-Donate-F15F2C?style=for-the-badge&logo=boosty&logoColor=white)](https://boosty.to/steklorez)
-[![YooMoney](https://img.shields.io/badge/ЮMoney-Donate-8B3FFD?style=for-the-badge)](https://yoomoney.ru/quickpay/confirm?billNumber=1M6C3GP143H.261215&quickpay-form=button)
+- VR shell (launcher) with games, apps and settings.
+- Low-latency head tracking.
+- Headset touchpad, Back and Home buttons, side volume keys.
+- Old VR games built on the Oculus Mobile SDK (VrApi) and VR video players such as SKYBOX.
+- Regular 2D Android apps on a "big screen".
+- Gear VR Controller (connects over Bluetooth LE from the settings).
+- Gamepads.
+- Lens and picture-size setup, plus a headset test scene.
 
-![](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=60&section=footer)
+## Requirements
 
-</div>
+- A Samsung Gear VR SM-R324 headset and a phone with USB-C and USB OTG (host mode) support.
+- 64-bit phones run 64-bit games. Old 32-bit games need a phone with 32-bit support (for example Android 13 or lower) or a special rooted setup.
+- A modern Android version (on Android 14+ the system shows warnings about old apps; the driver dismisses them automatically inside the headset).
 
-Hellmet — драйвер, который позволяет использовать шлем **Samsung Gear VR SM-R324** на телефонах **не от Samsung** (Pixel, iQOO и других Android-устройствах). Для работы шлема на Samsung нужен фирменный набор программ Samsung/Oculus; Hellmet заменяет его собственной реализацией.
+## Installation
 
-> Проект независимый и неофициальный. Не связан с Samsung, Meta или Oculus.
+1. Download the APK from [Releases](https://github.com/Steklorez/Hellmet/releases) and install it (allow installs from unknown sources; on some phones the installer asks you to confirm "I understand..." and "Continue installation").
+2. Open the accessibility settings and enable the **HeadsetKeys** service (it is needed for the headset buttons and for dismissing system dialogs).
+3. Insert the phone into the headset. Allow access to the USB device on first connection.
+4. For a desk test without wearing the headset, cover the proximity sensor between the lenses (for example with tape): while it is uncovered the headset stays silent and the touchpad and buttons do not work. In normal use nothing needs to be covered.
+5. For first-time setup, open "Settings" in the shell and run "Headset test and setup".
 
-## Что работает
-
-- VR-оболочка (лаунчер) с играми, программами и настройками.
-- Отслеживание поворота головы с низкой задержкой.
-- Тачпад шлема, кнопки «Назад» и «Домой», боковые клавиши громкости.
-- Старые VR-игры на Oculus Mobile SDK (VrApi) и VR-видеоплееры, например SKYBOX.
-- Обычные 2D-приложения на «большом экране».
-- Контроллер Gear VR (подключается по Bluetooth LE из настроек).
-- Геймпады.
-- Настройка линз и размера картинки, тестовая сцена для проверки шлема.
-
-## Требования
-
-- Шлем Samsung Gear VR SM-R324 и телефон с USB-C и поддержкой USB OTG (режим хоста).
-- 64-битные телефоны запускают 64-битные игры. Старые 32-битные игры требуют телефона с поддержкой 32-бит (например, Android 13 и ниже) либо специальной настройки с root-доступом.
-- Современный Android (на Android 14+ система показывает предупреждения о старых приложениях; драйвер закрывает их автоматически внутри шлема).
-
-## Установка
-
-1. Скачайте APK из раздела [Releases](https://github.com/Steklorez/Hellmet/releases) и установите на телефон (разрешите установку из неизвестных источников; на некоторых телефонах установщик просит подтвердить «Я понимаю…» и «Продолжить установку»).
-2. Откройте настройки специальных возможностей и включите службу **HeadsetKeys** (она нужна для кнопок шлема и закрытия системных окон).
-3. Вставьте телефон в шлем. При первом подключении разрешите доступ к USB-устройству.
-4. Для проверки на столе, без надетого шлема, датчик приближения между линзами нужно закрыть (например, скотчем): пока он открыт, шлем «молчит» — тачпад и кнопки не работают. В обычном использовании ничего заклеивать не нужно.
-5. Для первичной настройки откройте в оболочке «Настройки» и запустите «Тест и настройка шлема».
-
-## Проверено на
+## Tested phones
 
 - Google Pixel 7
 - Google Pixel 8 Pro
 - iQOO Neo3
 
-Совместимость с другими телефонами не гарантируется.
+Compatibility with other phones is not guaranteed.
 
-## Известные ограничения
+## Known limitations
 
-- На не-Samsung экранах картинка держится дольше (полная персистентность), поэтому при движении головы возможно ощущение «резиновой» задержки. Samsung в режиме шлема использует стробирование экрана, на других матрицах этого нет.
-- Из ~70 проверенных игр примерно 60 показывают VR-картинку; часть из них требует геймпад, интернет/серверы, данные игры или PC-стриминг.
-- Около 10 игр не работают: в основном используют очень старый встроенный VR-движок, у части не хватает файлов данных. Результаты зависят от телефона.
-- Старые игры не работают на 64-битных телефонах без 32-битной поддержки.
-- Серверы Oculus Gear VR недоступны: покупки и онлайн-функции игр, зависящие от них, не работают.
-- Некоторые телефоны отключают OTG через какое-то время простоя или после перезагрузки — тогда шлем не виден.
+- Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
+- Of roughly 70 tested games, about 60 show a VR picture; some of them need a gamepad, internet/servers, game data files or PC streaming.
+- About 10 games do not work: mostly they use a very old built-in VR engine, and some are missing data files. Results depend on the phone.
+- Old games do not run on 64-bit-only phones without 32-bit support.
+- The Oculus Gear VR servers are gone, so purchases and online features of games that depend on them do not work.
+- Some phones switch OTG off after some idle time or after a reboot; the headset is then not detected.
 
 <details>
 <summary><b>FAQ</b></summary>
 
-**Нужен ли root?** Нет, для 64-битных игр и оболочки он не нужен. Root нужен только для запуска 32-битных игр на телефонах без их поддержки.
+**Do I need root?** No, not for the shell and 64-bit games. Root is only needed to run 32-bit games on phones without 32-bit support.
 
-**Тачпад и кнопки не реагируют.** Проверьте, что включена служба HeadsetKeys и что датчик приближения между линзами закрыт (голова во шлеме).
+**The touchpad and buttons do not respond.** Make sure the HeadsetKeys service is enabled and the proximity sensor between the lenses is covered (the headset is being worn).
 
-**Шлем не определяется после перезагрузки.** Проверьте, что включён режим OTG, и переподключите шлем.
+**The headset is not detected after a reboot.** Make sure OTG is enabled and reconnect the headset.
 
-**Откуда брать игры?** Hellmet игры не содержит и не предоставляет.
+**Where do I get games?** Hellmet does not contain or provide games.
 
 </details>
 
-## Законность
+## Legal
 
-Используйте только с играми и приложениями, которые у вас есть на законных основаниях. Пиратский контент не предоставляется и не поддерживается. Репозиторий не содержит файлов Samsung или Oculus.
+Use only with games and apps you own legally. Pirated content is neither provided nor supported. The repository contains no Samsung or Oculus files.
 
-## Отказ от ответственности
+## Disclaimer
 
-Hellmet не связан с Samsung, Meta или Oculus; все названия принадлежат их владельцам. Программа предоставляется «как есть», без гарантий. Используйте на свой риск.
+Hellmet is not affiliated with Samsung, Meta or Oculus; all names belong to their owners. The software is provided "as is", without warranty. Use at your own risk.
 
----
+## Support the project
 
-<a id="english"></a>
-## English
+Hellmet is free and ad-free. If you want to say thanks for its development, you can make a one-off donation or subscribe. Thank you!
 
-**Hellmet** is a driver that makes the **Samsung Gear VR SM-R324** headset work on **non-Samsung Android phones** (Pixel, iQOO and others), replacing the Samsung/Oculus software stack with an independent implementation.
+<table align="center">
+<tr>
+<td align="center" width="220"><a href="https://yoomoney.ru/quickpay/confirm?billNumber=1M6C3GP143H.261215&quickpay-form=button"><img src="assets/qr-yoomoney.png" width="160" alt="ЮMoney QR"></a><br><b>ЮMoney</b><br><sub>card or wallet</sub><br><br><a href="https://yoomoney.ru/quickpay/confirm?billNumber=1M6C3GP143H.261215&quickpay-form=button"><img src="https://img.shields.io/badge/ЮMoney-Donate-8B3FFD?style=for-the-badge" alt="ЮMoney"></a></td>
+<td align="center" width="220"><a href="https://boosty.to/steklorez"><img src="assets/qr-boosty.png" width="160" alt="Boosty QR"></a><br><b>Boosty</b><br><sub>subscription or donation</sub><br><br><a href="https://boosty.to/steklorez"><img src="https://img.shields.io/badge/Boosty-Donate-F15F2C?style=for-the-badge&logo=boosty&logoColor=white" alt="Boosty"></a></td>
+<td align="center" width="220"><a href="https://ko-fi.com/I3I0273OYI"><img src="assets/qr-kofi.png" width="160" alt="Ko-fi QR"></a><br><b>Ko-fi</b><br><sub>one-off donation</sub><br><br><a href="https://ko-fi.com/I3I0273OYI"><img src="https://img.shields.io/badge/Ko--fi-Donate-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a></td>
+</tr>
+</table>
 
-**Works:** VR shell/launcher, low-latency head tracking, touchpad plus Back/Home/volume keys, old Oculus Mobile SDK VR games and video players (e.g. SKYBOX), 2D apps on a big screen, Gear VR Controller, gamepads, lens/picture setup and a headset test scene.
-
-**Requirements:** USB-C phone with OTG. 64-bit phones run 64-bit games; old 32-bit games need a phone with 32-bit support (e.g. Android 13 or lower) or a rooted setup.
-
-**Install:** download the APK from [Releases](https://github.com/Steklorez/Hellmet/releases), install it, enable the accessibility service "HeadsetKeys", allow USB access on first insert. The proximity sensor between the lenses must be covered only for desk tests (without wearing the headset).
-
-**Tested on:** Pixel 7, Pixel 8 Pro, iQOO Neo3.
-
-**Limits:** non-Samsung panels have full persistence (no strobing), so head motion can feel "rubbery"; roughly 60 of ~70 tested games show a VR picture, about 10 do not work; Oculus servers are gone, so online/store features do not work.
-
-**Legal:** use only with games you own; no pirated content is provided or supported. Not affiliated with Samsung, Meta or Oculus. Provided as is, no warranty.
-
-**Support the project:** use the Ko-fi, Boosty and ЮMoney buttons at the top of this page.
+<p align="center"><sub>Scan a QR code with another phone, or click the button to open the link here.</sub></p>
