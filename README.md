@@ -2,7 +2,7 @@
 
 **Русский** | [English below](#english)
 
-**Шлем Samsung Gear VR на телефонах не от Samsung: Pixel, vivo и другие Android-устройства, без фирменного ПО Samsung.**
+**Шлем Samsung Gear VR на телефонах не от Samsung: Pixel, iQOO и другие Android-устройства, без фирменного ПО Samsung.**
 
 [![Latest release](https://img.shields.io/github/v/release/Steklorez/Hellmet)](https://github.com/Steklorez/Hellmet/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Steklorez/Hellmet/total)](https://github.com/Steklorez/Hellmet/releases)
@@ -23,7 +23,7 @@
 
 </div>
 
-Hellmet — драйвер, который позволяет использовать шлем **Samsung Gear VR SM-R324** на телефонах **не от Samsung** (Pixel, vivo и других Android-устройствах). Для работы шлема на Samsung нужен фирменный набор программ Samsung/Oculus; Hellmet заменяет его собственной реализацией.
+Hellmet — драйвер, который позволяет использовать шлем **Samsung Gear VR SM-R324** на телефонах **не от Samsung** (Pixel, iQOO и других Android-устройствах). Для работы шлема на Samsung нужен фирменный набор программ Samsung/Oculus; Hellmet заменяет его собственной реализацией.
 
 > Проект независимый и неофициальный. Не связан с Samsung, Meta или Oculus.
 
@@ -95,7 +95,7 @@ Hellmet не связан с Samsung, Meta или Oculus; все названи�
 <a id="english"></a>
 ## English
 
-**Hellmet** is a driver that makes the **Samsung Gear VR SM-R324** headset work on **non-Samsung Android phones** (Pixel, vivo and others), replacing the Samsung/Oculus software stack with an independent implementation.
+**Hellmet** is a driver that makes the **Samsung Gear VR SM-R324** headset work on **non-Samsung Android phones** (Pixel, iQOO and others), replacing the Samsung/Oculus software stack with an independent implementation.
 
 **Works:** VR shell/launcher, low-latency head tracking, touchpad plus Back/Home/volume keys, old Oculus Mobile SDK VR games and video players (e.g. SKYBOX), 2D apps on a big screen, Gear VR Controller, gamepads, lens/picture setup and a headset test scene.
 
