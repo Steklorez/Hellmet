@@ -1,0 +1,11 @@
+# Changelog / Список изменений
+
+## 0.9.1 beta — 2026-12-22
+- Экран телефона больше не гаснет по таймауту, пока он в шлеме (после снятия гаснет через 10 секунд)
+- Кнопки громкости контроллера Gear VR работают в играх
+- Доработки трекера, датчика надевания, тачпада и предсказания движения головы
+
+*The phone screen stays on in the headset; Gear VR Controller volume works in games; tracker, wear sensor, touchpad and motion prediction updates.*
+
+## 0.9 beta — 2026-12-20
+- Первый публичный релиз / first public release
