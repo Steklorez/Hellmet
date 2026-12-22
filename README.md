@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> # ⚠️ THE FILES HERE ARE NOT COMPLETE
+> **Fonts, icons, sounds and other Meta / Oculus resources are removed from `SystemActivities`**: they are copyrighted by others, I cannot ship them in my app, or the repository may be blocked. Because of this some games may ask for a "system update", hang while loading or show menus without icons and text.
+>
+> **The full files are in the [4PDA forum thread](https://4pda.to/forum/index.php?showtopic=1132115&view=findpost&p=146602471)** (in Russian).
+>
+> This will most likely be solved: either the file will be distributed separately, or I will make my own fonts and resources that the games need.
+
 <p align="center"><img src="assets/hellmet-logo.png" width="520" alt="Hellmet"></p>
 
 <h1 align="center">Hellmet</h1>
