@@ -20,13 +20,13 @@ Not for the shell, 64-bit games and ordinary apps. Root is only needed to run **
 Many of them. For every game you can choose whether Hellmet introduces itself as a Gear VR or an Oculus Go. Without a controller the headset touchpad takes its place where the game allows it. See the [list](games.md).
 
 ### Does the Gear VR Controller work?
-Yes, over Bluetooth: *Settings → Gear VR Controller*, hold Home for 3 seconds. The new motion handling in 0.10 is experimental.
+Yes, over Bluetooth: *Settings → Gear VR Controller*, hold Home for 3 seconds. The new motion handling is experimental.
 
 ### Can I play PC VR games?
 The ALVR and VRidge clients open and wait for a PC server, but streaming a game has not been tested. The headset only senses turning, not moving through the room.
 
 ### Can I watch YouTube or films?
-Yes: in VR players such as SKYBOX, or in ordinary Android apps on the big virtual screen.
+Yes: in VR players such as SKYBOX, or in ordinary Android apps on the big virtual screen. The big screen can also show 3D films (side by side or over-under): hold Back → *Screen* → *3D*.
 
 ### Why does the picture feel "rubbery" when I turn my head?
 Samsung phones flash the screen for a very short time in headset mode. Other phones keep each frame lit longer, which the eye sees as blur.

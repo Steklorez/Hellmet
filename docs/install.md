@@ -10,7 +10,7 @@ description: Step by step installation of Hellmet, OTG and permission settings, 
 
 1. Download all three APK files from the [latest release](https://github.com/Steklorez/Hellmet/releases) and install them in order: `1-Hellmet`, `2-Hellmet-Horizon`, `3-Hellmet-SystemActivities`. Update over an older version without uninstalling.
 2. Open Hellmet on the phone and allow what it asks for.
-3. In the accessibility settings switch on **"Hellmet: кнопки шлема"** (headset buttons).
+3. In the accessibility settings switch on **"Hellmet: headset buttons"**.
 4. If the phone has an **OTG** switch, turn it on.
 5. Put the phone into the headset. The first time Android asks about the "Gear VR" device: tick "open when connected" and press OK. After that Hellmet starts by itself.
 6. In the shell open *Settings → Headset test and set-up* and check picture, buttons and touchpad.
@@ -29,4 +29,4 @@ description: Step by step installation of Hellmet, OTG and permission settings, 
 
 - Look it up in the [compatibility list](games.md).
 - Many Gear VR games are 32-bit. Phones that run only 64-bit apps, such as the Pixel 7 and newer, cannot install them without a special rooted set-up.
-- Start Hellmet first, then the game: a game started on its own may run at 60 Hz.
+- Start the game from the Hellmet shell. If it still does not start, tell us the game and the phone.

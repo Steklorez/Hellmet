@@ -28,7 +28,7 @@ Hellmet does not contain games and does not tell you where to get them. Use what
 
 ## Starts and shows a correct VR picture
 
-A Night Sky · Affected · Angry Birds VR · Apollo 11 · Augmented Empire · Bait! · Bandit Six · Bandit Six: Salvo · Blade Runner 2049: Replicant Pursuit · BlazeRush · Cycle · Cursed Sanctum · Dead and Buried · Dead Secret · Death Horizon · Deer Hunter VR · Defense Grid 2 · Disc League · Dreadhalls · Drop Dead · Dungeon Chess · End Space · Epic Roller Coasters · Escape! VR Bomb Room · Esper 2 · Fractal Combat X · Froggie Jump VR · Future Rider · Goosebumps · Infection Horror · Into the Dead · Jake and Tess' Finding Monsters · Keep Talking and Nobody Explodes · Land's End · Metro-2 · Micro Machines · Minecraft (gamepad) · Nomads · Ocean Rift · Oculus Prologue · Pinball FX2 VR (gamepad) · Racket Fury · Radial-G · Republique VR · RUSH · Sisters · Suicide Squad VR · SWAT Academy · Tactera · Terminal · Terror Cave · Titans of Space Plus · Ultrawings · Wands · When Aliens! Attack!
+A Night Sky · Affected · Angry Birds VR · Apollo 11 · Augmented Empire · Bait! · Bandit Six · Bandit Six: Salvo · Blade Runner 2049: Replicant Pursuit · BlazeRush · Cycle · Cursed Sanctum · Dead and Buried · Dead Secret · Death Horizon · Dear Angelica · Deer Hunter VR · Defense Grid 2 · Disc League · Dreadhalls · Drop Dead · Dungeon Chess · End Space · Epic Roller Coasters · EQQO · Escape! VR Bomb Room · Esper 2 · Fractal Combat X · Froggie Jump VR · Future Rider · Goosebumps · Infection Horror · Into the Dead · Jake and Tess' Finding Monsters · Keep Talking and Nobody Explodes · Land's End · Metro-2 · Micro Machines · Minecraft (gamepad) · Nomads · Ocean Rift · Oculus Prologue · Pinball FX2 VR (gamepad) · Racket Fury · Radial-G · Republique VR · RUSH · Sisters · Suicide Squad VR · SWAT Academy · Tactera · Terminal · Terror Cave · The Rabbit Hole · Titans of Space Plus · Ultrawings · Wands · When Aliens! Attack!
 
 **Video and tools:** SKYBOX VR Player · Pigasus · YouTube VR · GizmoVR · Firefox Reality · Moonlight for Go · ALVR and VRidge clients (need a PC server)
 
@@ -36,8 +36,7 @@ A Night Sky · Affected · Angry Birds VR · Apollo 11 · Augmented Empire · Ba
 
 | Game | What happens |
 |---|---|
-| Face Your Fears | In 0.10 stays on the logo until the Hellmet menu is opened and closed; fix is ready for the next version |
-| EQQO, The Rabbit Hole, Dear Angelica | Wrong or black picture in 0.10; fix is ready for the next version |
+| Face Your Fears | Up to 0.10 it stayed on the logo until the Hellmet menu was opened and closed. 0.11 has a fix, not yet checked with this game |
 | Esper, Evil Robot Traffic Jam, Dark Days | Do not start in VR: the game's own store check fails |
 | Adventure Time: Magic Man's Head Games | Flat picture: very old built-in VR engine |
 | The Hospital | Runs on the iQOO Neo3; unreliable on Android 16 |
