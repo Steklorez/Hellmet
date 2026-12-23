@@ -1,10 +1,5 @@
-> [!IMPORTANT]
-> # ⚠️ THE FILES HERE ARE NOT COMPLETE
-> **Fonts, icons, sounds and other Meta / Oculus resources are removed from `SystemActivities`**: they are copyrighted by others, I cannot ship them in my app, or the repository may be blocked. Because of this some games may ask for a "system update", hang while loading or show menus without icons and text.
->
-> **Details are in the [Hellmet thread on 4PDA](https://4pda.to/forum/index.php?showtopic=1132115&view=findpost&p=146602471)** (in Russian).
->
-> This will most likely be solved: either the file will be distributed separately, or I will make my own fonts and resources that the games need.
+> [!NOTE]
+> **Since 0.10 `SystemActivities` contains Hellmet's own fonts, icons and sounds** instead of the Meta / Oculus files. Games that used to ask for a "system update" or showed menus without text should now start. Checked with several games; if you see a menu without text, please report it in the [Hellmet thread on 4PDA](https://4pda.to/forum/index.php?showtopic=1132115&view=findpost&p=146602471) (in Russian).
 
 <p align="center"><img src="assets/hellmet-logo.png" width="520" alt="Hellmet"></p>
 
@@ -29,12 +24,14 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 
 ## Features
 
-- VR shell (launcher) with games, apps and settings.
+- 3D VR shell: home, games, apps, settings; control by gaze, touchpad or controller ray.
+- Menu over any game (long Back or short Home): recenter, screenshot, volume, brightness, exit.
 - Low-latency head tracking.
 - Headset touchpad, Back and Home buttons, side volume keys.
 - Old VR games built on the Oculus Mobile SDK (VrApi) and VR video players such as SKYBOX.
 - Regular 2D Android apps on a "big screen".
-- Gear VR Controller (connects over Bluetooth LE from the settings).
+- Oculus Go apps: without a controller the headset touchpad takes its place.
+- Gear VR Controller (connects over Bluetooth LE from the settings); the new motion handling is experimental.
 - Gamepads.
 - Lens and picture-size setup, plus a headset test scene.
 
@@ -64,7 +61,8 @@ Compatibility with other phones is not guaranteed.
 
 - Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
 - Of roughly 70 tested games, about 60 show a VR picture; some of them need a gamepad, internet/servers, game data files or PC streaming.
-- About 10 games do not work: mostly they use a very old built-in VR engine, and some are missing data files. Results depend on the phone.
+- About 10 games do not work: some use a very old built-in VR engine, some are missing data files. Results depend on the phone.
+- iQOO Neo3: the lock screen covers the game, so unlock the phone before putting it into the headset.
 - Old games do not run on 64-bit-only phones without 32-bit support.
 - The Oculus Gear VR servers are gone, so purchases and online features of games that depend on them do not work.
 - Some phones switch OTG off after some idle time or after a reboot; the headset is then not detected.
