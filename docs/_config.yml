@@ -1,0 +1,9 @@
+title: Hellmet
+description: Use a Samsung Gear VR headset on Pixel, iQOO and other non-Samsung Android phones.
+url: https://steklorez.github.io
+baseurl: /Hellmet
+theme: jekyll-theme-cayman
+show_downloads: false
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

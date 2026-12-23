@@ -22,6 +22,8 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 
 > This is an independent, unofficial project. It is not affiliated with Samsung, Meta or Oculus.
 
+**Guides:** [Installation](docs/install.md) · [Game compatibility](docs/games.md) · [Questions and answers](docs/faq.md) · [How it works](docs/how-it-works.md)
+
 ## New in 0.10
 
 Oculus shut down the Gear VR servers and Samsung abandoned the headset, but it is too early for it to retire. 0.10 is the biggest update so far: almost everything was reworked, from the shell to the way the picture is shown. Oculus Mobile SDK support is wider: each game gets answers that match its own SDK version, from the oldest ones to Oculus Go, and requests to the closed Oculus services no longer hang games.

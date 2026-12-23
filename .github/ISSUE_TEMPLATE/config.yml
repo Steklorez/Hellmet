@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and answers / Вопросы и ответы
+    url: https://steklorez.github.io/Hellmet/faq
+    about: Look here first / Сначала посмотрите здесь
+  - name: Тема на 4PDA (по-русски)
+    url: https://4pda.to/forum/index.php?showtopic=1132115
+    about: Обсуждение на русском

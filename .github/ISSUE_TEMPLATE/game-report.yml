@@ -1,0 +1,25 @@
+name: Game report / Отчёт об игре
+description: A game or app works, or does not / Игра работает или не работает
+labels: [game]
+body:
+  - type: input
+    id: game
+    attributes: {label: "Game and version / Игра и версия"}
+    validations: {required: true}
+  - type: input
+    id: phone
+    attributes: {label: "Phone and Android version / Телефон и версия Android", placeholder: "Pixel 7, Android 16"}
+    validations: {required: true}
+  - type: input
+    id: hellmet
+    attributes: {label: "Hellmet version / Версия Hellmet", placeholder: "0.10 beta"}
+    validations: {required: true}
+  - type: dropdown
+    id: result
+    attributes:
+      label: "Result / Результат"
+      options: ["Works / Работает", "Works with faults / Работает с ошибками", "Does not work / Не работает"]
+    validations: {required: true}
+  - type: textarea
+    id: details
+    attributes: {label: "What happens? / Что происходит?", description: "Please do not post personal data or links to pirated games. / Без личных данных и ссылок на пиратские игры."}

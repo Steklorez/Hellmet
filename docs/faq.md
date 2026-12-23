@@ -1,0 +1,41 @@
+---
+title: Gear VR on Pixel and other Android phones - questions and answers
+description: Does Gear VR work without a Samsung phone? Is root needed? Which Gear VR models and games work after Oculus closed its servers? Answers about Hellmet.
+---
+# Questions and answers
+
+### Does the Gear VR work with a phone that is not a Samsung?
+With Samsung's own software, no. With Hellmet, yes: it replaces the Samsung and Oculus software the headset needs. It is tested on Pixel 7, Pixel 8 Pro (earlier versions) and iQOO Neo3.
+
+### Which Gear VR models are supported?
+Only the **SM-R324** (2017, USB-C, sold with the controller) has been tested.
+
+### Does the Gear VR still work after Oculus shut down its servers?
+Games that need nothing from the servers can run with Hellmet. Store purchases, multiplayer and downloads that depended on the servers do not work.
+
+### Do I need root?
+Not for the shell, 64-bit games and ordinary apps. Root is only needed to run **32-bit** games on phones that cannot run 32-bit apps, such as the Pixel 7 and newer.
+
+### Can I run Oculus Go games?
+Many of them. For every game you can choose whether Hellmet introduces itself as a Gear VR or an Oculus Go. Without a controller the headset touchpad takes its place where the game allows it. See the [list](games.md).
+
+### Does the Gear VR Controller work?
+Yes, over Bluetooth: *Settings → Gear VR Controller*, hold Home for 3 seconds. The new motion handling in 0.10 is experimental.
+
+### Can I play PC VR games?
+The ALVR and VRidge clients open and wait for a PC server, but streaming a game has not been tested. The headset only senses turning, not moving through the room.
+
+### Can I watch YouTube or films?
+Yes: in VR players such as SKYBOX, or in ordinary Android apps on the big virtual screen.
+
+### Why does the picture feel "rubbery" when I turn my head?
+Samsung phones flash the screen for a very short time in headset mode. Other phones keep each frame lit longer, which the eye sees as blur.
+
+### Does it work on Samsung phones?
+Do not install it over the original Gear VR software. It uses the same package name, because games look for it, and would replace the original driver.
+
+### Does Hellmet collect data?
+No. It does not collect or send any data.
+
+### Is it free? Is the source open?
+It is free and without ads. The source is not published yet.

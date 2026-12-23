@@ -1,0 +1,19 @@
+name: Problem or phone report / Проблема или отчёт о телефоне
+description: Headset, buttons, picture, shell, a new phone / Шлем, кнопки, картинка, оболочка, новый телефон
+body:
+  - type: input
+    id: phone
+    attributes: {label: "Phone and Android version / Телефон и версия Android"}
+    validations: {required: true}
+  - type: input
+    id: headset
+    attributes: {label: "Headset model / Модель шлема", placeholder: "SM-R324"}
+    validations: {required: true}
+  - type: input
+    id: hellmet
+    attributes: {label: "Hellmet version / Версия Hellmet"}
+    validations: {required: true}
+  - type: textarea
+    id: what
+    attributes: {label: "What happens, and what did you expect? / Что происходит и чего вы ждали?"}
+    validations: {required: true}

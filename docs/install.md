@@ -1,0 +1,32 @@
+---
+title: How to set up a Samsung Gear VR on a non-Samsung phone
+description: Step by step installation of Hellmet, OTG and permission settings, first start in the Gear VR SM-R324, and what to do when the headset is not detected.
+---
+# How to set up a Gear VR on a non-Samsung phone
+
+**You need:** a Samsung Gear VR **SM-R324**, an Android 8.1+ phone with USB-C and USB OTG that fits the headset.
+
+> Do **not** install Hellmet on a Samsung phone that still has the original Gear VR software: it would replace the original driver.
+
+1. Download all three APK files from the [latest release](https://github.com/Steklorez/Hellmet/releases) and install them in order: `1-Hellmet`, `2-Hellmet-Horizon`, `3-Hellmet-SystemActivities`. Update over an older version without uninstalling.
+2. Open Hellmet on the phone and allow what it asks for.
+3. In the accessibility settings switch on **"Hellmet: кнопки шлема"** (headset buttons).
+4. If the phone has an **OTG** switch, turn it on.
+5. Put the phone into the headset. The first time Android asks about the "Gear VR" device: tick "open when connected" and press OK. After that Hellmet starts by itself.
+6. In the shell open *Settings → Headset test and set-up* and check picture, buttons and touchpad.
+
+**Gear VR Controller:** *Settings → Gear VR Controller*, then hold Home on the controller for 3 seconds. No Bluetooth pairing in the phone's settings is needed.
+
+**Ordinary apps on the big screen** need a one-time set-up over Wi-Fi; Hellmet guides you through it.
+
+## The headset is not detected
+
+- Check OTG. Some phones switch it off when idle or after a reboot.
+- Take the phone out and put it in again.
+- Touchpad and keys stay silent until the sensor between the lenses is covered. That is normal when the headset is not worn.
+
+## A game does not start
+
+- Look it up in the [compatibility list](games.md).
+- Many Gear VR games are 32-bit. Phones that run only 64-bit apps, such as the Pixel 7 and newer, cannot install them without a special rooted set-up.
+- Start Hellmet first, then the game: a game started on its own may run at 60 Hz.
