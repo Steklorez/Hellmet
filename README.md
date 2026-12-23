@@ -16,7 +16,7 @@
 
 <p align="center"><img src="assets/overview.png" width="900" alt="Hellmet screenshots"></p>
 
-<p align="center"><sub>Hellmet 0.10 shell (the language follows the phone). The games in the picture are made up: Hellmet shows the ones installed on your phone. How it works: install Hellmet → insert the phone into the headset → pick games with gaze and touchpad → play in VR.</sub></p>
+<p align="center"><sub>Hellmet 0.10 on a Pixel 7 (the language follows the phone). Hellmet shows the games installed on your phone; games are not included. How it works: install Hellmet → insert the phone into the headset → pick games with gaze and touchpad → play in VR.</sub></p>
 
 Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on **non-Samsung Android phones** (Pixel, iQOO and other Android devices). On a Samsung phone the headset needs Samsung's own software stack plus the Oculus runtime; Hellmet replaces it with an independent implementation, so you can run **Gear VR on a Pixel** and other phones, and play old **Oculus Gear VR games** built on the **Oculus Mobile SDK (VrApi)**.
 
@@ -25,7 +25,7 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 ## Features
 
 - 3D VR shell: home, games, apps, settings; control by gaze, touchpad or controller ray.
-- Menu over any game (long Back or short Home): recenter, screenshot, volume, brightness, exit.
+- Menu over any game (long Back or short Home): recenter (the big middle button: look straight ahead and press), screenshot, volume, brightness, exit.
 - Low-latency head tracking.
 - Headset touchpad, Back and Home buttons, side volume keys.
 - Old VR games built on the Oculus Mobile SDK (VrApi) and VR video players such as SKYBOX.
