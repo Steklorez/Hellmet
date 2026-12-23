@@ -22,6 +22,21 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 
 > This is an independent, unofficial project. It is not affiliated with Samsung, Meta or Oculus.
 
+## New in 0.10
+
+Oculus shut down the Gear VR servers and Samsung abandoned the headset, but it is too early for it to retire. 0.10 is the biggest update so far: almost everything was reworked, from the shell to the way the picture is shown. Oculus Mobile SDK support is wider: each game gets answers that match its own SDK version, from the oldest ones to Oculus Go, and requests to the closed Oculus services no longer hang games.
+
+- 🕹 **Oculus Go apps:** many already ran before, now Hellmet can identify itself to them as an Oculus Go.
+- 🌌 **New 3D shell**, built from scratch.
+- 🎯 **Quick settings right in the game:** volume, brightness, screenshot and Recenter, which puts the picture straight in front of you.
+- ⚡ **The picture follows your head faster:** latency is about 1.5 times lower on some phones, and some old games run twice as smoothly.
+- 👁 **The picture sits exactly over the lenses**, also in games where it used to be shifted.
+- ↩ **Back and leaving games fixed:** no more black screen.
+- 🧟 **InMind and When Aliens! Attack! are alive again.**
+- 🎨 **Own fonts, icons and sounds:** no Oculus files inside.
+
+All changes: [CHANGELOG](CHANGELOG.md).
+
 ## Features
 
 - 3D VR shell: home, games, apps, settings; control by gaze, touchpad or controller ray.
@@ -44,7 +59,7 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 ## Installation
 
 1. Download the APK from [Releases](https://github.com/Steklorez/Hellmet/releases) and install it (allow installs from unknown sources; on some phones the installer asks you to confirm "I understand..." and "Continue installation").
-2. Open the accessibility settings and enable the **HeadsetKeys** service (it is needed for the headset buttons and for dismissing system dialogs).
+2. Open the accessibility settings and enable the **"Hellmet: кнопки шлема"** (headset buttons) service (it is needed for the headset buttons and for dismissing system dialogs).
 3. Insert the phone into the headset. Allow access to the USB device on first connection.
 4. For a desk test without wearing the headset, cover the proximity sensor between the lenses (for example with tape): while it is uncovered the headset stays silent and the touchpad and buttons do not work. In normal use nothing needs to be covered.
 5. For first-time setup, open "Settings" in the shell and run "Headset test and setup".
@@ -72,7 +87,7 @@ Compatibility with other phones is not guaranteed.
 
 **Do I need root?** No, not for the shell and 64-bit games. Root is only needed to run 32-bit games on phones without 32-bit support.
 
-**The touchpad and buttons do not respond.** Make sure the HeadsetKeys service is enabled and the proximity sensor between the lenses is covered (the headset is being worn).
+**The touchpad and buttons do not respond.** Make sure the "Hellmet: кнопки шлема" (headset buttons) service is enabled and the proximity sensor between the lenses is covered (the headset is being worn).
 
 **The headset is not detected after a reboot.** Make sure OTG is enabled and reconnect the headset.
 
