@@ -35,7 +35,7 @@ Samsung phones flash the screen for a very short time in headset mode. Other pho
 Do not install it over the original Gear VR software. It uses the same package name, because games look for it, and would replace the original driver.
 
 ### Does Hellmet collect data?
-No. It does not collect or send any data.
+Only if you agree. Hellmet asks once whether it may send one anonymous record a day: Hellmet version, phone model, Android version and a few similar facts. No list of games, no times, no place, no files. Nothing is sent before you press "Send", and you can switch it off at any time. [Full text](https://github.com/Steklorez/Hellmet#anonymous-statistics).
 
 ### Is it free? Is the source open?
 It is free and without ads. The source is not published yet.

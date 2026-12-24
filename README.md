@@ -24,15 +24,13 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 
 **Guides:** [Installation](docs/install.md) · [Game compatibility](docs/games.md) · [Questions and answers](docs/faq.md) · [How it works](docs/how-it-works.md)
 
-## New in 0.11
+## New in 0.12
 
-- 🌐 **Russian and English** throughout the app and the shell.
-- 🎬 **3D films on the big screen:** side by side or over-under, remembered for each app. The big screen also has a new menu.
-- 🛋 **Lying-down mode:** a button in the top right corner of the shell puts the picture in front of you even when you look at the ceiling.
-- 🎯 **Recentering** closes the menu at once: a 3-2-1 countdown, and the game or video goes on.
-- 📋 **Phone check:** tells you whether a phone suits the headset.
-- ✨ **Smooth animations** in the shell; you can switch them off.
-- 🛠 **Fixed:** Dear Angelica, YouTube VR, EQQO and The Rabbit Hole, Back on the big screen, the touchpad in the shell.
+- ⏸ **Pause when you take the headset off:** games, videos and sound stop and go on when you put it back on. You can switch it off in the settings.
+- 📊 **Anonymous statistics, only if you agree:** they show which phones Hellmet runs on. [What is sent](#anonymous-statistics).
+- 🛠 **Fixed:** YouTube and some other apps stayed black on the big screen; old games could get the worn / taken-off state the wrong way round.
+
+**In 0.11:** Russian and English, 3D films on the big screen, lying-down mode, phone check, smoother recentering.
 
 All changes: [CHANGELOG](CHANGELOG.md).
 
@@ -63,6 +61,10 @@ All changes: [CHANGELOG](CHANGELOG.md).
 3. Insert the phone into the headset. Allow access to the USB device on first connection.
 4. For a desk test without wearing the headset, cover the proximity sensor between the lenses (for example with tape): while it is uncovered the headset stays silent and the touchpad and buttons do not work. In normal use nothing needs to be covered.
 5. For first-time setup, open "Settings" in the shell and run "Headset test and setup".
+
+## Anonymous statistics
+
+At the first start of the new version Hellmet asks whether it may send one anonymous record a day. Nothing is sent until you press "Send"; without it everything works the same. The record holds: Hellmet version, phone maker and model, Android version, 64 or 32 bit, phone language, refresh rate, whether a headset was connected, whether the big screen was opened, the day of the first and the last sending. It is kept under a random number that is not linked to your name, account or phone. There is no list of games or apps, no times, no place, no files. Why: to see which phones Hellmet is needed on and what to fix first; the author may publish totals. The data is kept in Google Firebase; Google sees the IP address during sending and keeps it for a few weeks, it does not get into the statistics. The author deletes records that were not updated for 400 days. You can switch it off at any time at the bottom of the Hellmet page on the phone or in the settings of the VR menu: the data of this install is erased from the server at once, or the next time Hellmet is opened with internet. Switch it off before uninstalling: afterwards your record cannot be recognised. Responsible for the data: the author of Hellmet (Steklorez), questions through GitHub Issues.
 
 ## Tested phones
 
