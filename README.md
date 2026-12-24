@@ -24,6 +24,9 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 
 **Guides:** [Installation](docs/install.md) · [Game compatibility](docs/games.md) · [Questions and answers](docs/faq.md) · [How it works](docs/how-it-works.md)
 
+> [!IMPORTANT]
+> **Update to 0.12.1.** Up to 0.12 Hellmet could press "Allow" in the permission question of any app, even without the headset, and wrote notification texts into its log. Found in the code, no known case. After updating, look through the permission manager in your phone's settings. [What was wrong](CHANGELOG.md).
+
 ## New in 0.12
 
 - ⏸ **Pause when you take the headset off:** games, videos and sound stop and go on when you put it back on. You can switch it off in the settings.
