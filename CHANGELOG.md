@@ -7,9 +7,11 @@
 - Клавиатура и набор голосом на большом экране; программы больше не убегают на экран телефона; на линию времени в видео можно просто нажать
 - Пауза после снятия шлема включается меньше чем за секунду; точка прячется в фильмах; двойное «Домой» возвращает в Hellmet; программы не копятся в списке недавних
 - Исправлено: на Android 16 и новее некоторые старые игры могли внезапно закрыться. VR-копии игр нужно сделать заново
+- Hellmet больше не выдаёт открытой игре или программе все разрешения, которые она просит. VR-игре — только файлы и медиа, микрофон и камеру после вашего «да»; обычной программе — ничего, на вопрос Android отвечаете вы. Выданное раньше остаётся, проверьте разрешения в настройках телефона
+- Значок в меню, когда вышла новая версия: раз в день Hellmet спрашивает её номер у GitHub, можно выключить. Сердечко «Поддержать» тихо пульсирует
 - Новые разрешения: камера, микрофон, доступ к уведомлениям. Hellmet объясняет каждое перед вопросом, без них остальное работает
 
-*A browser in the headset with ad blocking on sites; a view of the room through the phone's camera; notifications as cards; keyboard and voice typing on the big screen; a quicker pause, the dot hides in films, Home twice returns to Hellmet; fixed: some old games could close suddenly on Android 16 and newer (make VR copies again). New permissions: camera, microphone, notification access, each explained first and optional.*
+*A browser in the headset with ad blocking on sites; a view of the room through the phone's camera; notifications as cards; keyboard and voice typing on the big screen; a quicker pause, the dot hides in films, Home twice returns to Hellmet; fixed: some old games could close suddenly on Android 16 and newer (make VR copies again). Hellmet no longer gives an opened game or app every permission it asks for: a VR game gets files and media, microphone and camera only after your yes; an ordinary app gets nothing by itself. Permissions given earlier stay, please look through them. A sign in the menu shows a new version (GitHub is asked once a day, can be switched off). New permissions: camera, microphone, notification access, each explained first and optional.*
 
 ## 0.12.1 beta — 2026-12-24
 **Исправление безопасности, обновитесь.**

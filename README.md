@@ -33,6 +33,8 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 - 👀 **Look around without taking the headset off:** press Back twice on the home page to see the room through the phone's camera.
 - 💬 **Notifications as a card**, in games too.
 - ⌨️ **Keyboard and voice typing on the big screen**, and ordinary apps stay in the headset.
+- 🔒 **Games and apps no longer get every permission they ask for.**
+- 🔔 **A sign in the menu when a new version is out.**
 - 🛠 **Fixed:** on Android 16 and newer some old games could close suddenly.
 
 New permissions and data: [what the new features see](#what-the-new-features-see).
@@ -80,7 +82,8 @@ Hellmet has no server of its own for any of this. You can say no to each permiss
 - **Voice typing.** The microphone is on only while the dot is lit. Speech is turned into text by the phone's own speech service, usually Google; if the phone can do it on the device, that is used first. Hellmet stores neither sound nor text.
 - **Notification cards.** With notification access Hellmet can read the phone's notifications. It uses them only while the headset is on and does not store or send the texts. The game you are in receives the card as a finished picture. In the settings you can show only the app's name or switch cards off.
 - **Room view.** The camera is on only while you look. Nothing is recorded or sent.
-- **Ordinary apps and games.** If you have connected the big screen, Hellmet gives a game or app you open in the headset the permissions it asks for, because Android's questions cannot be answered comfortably there. You can take them back in the phone's settings.
+- **Permissions of games and apps.** If you have connected the big screen, Hellmet gives a VR game access to files and media before it starts: many old games do not run without it, and in VR nobody can answer Android's question. For the microphone and the camera it asks you first, separately for each game. Location, contacts, messages, calls, calendar and the like it never gives by itself. An ordinary app on the big screen gets nothing by itself: you answer Android's question. Up to 0.12.1 Hellmet gave an opened game or app everything it asked for; those permissions stay until you take them back in the phone's settings.
+- **New version.** Once a day Hellmet asks GitHub for the newest version number; as with any connection, GitHub sees your IP address. Nothing else is sent and nothing is downloaded by itself. You can switch it off in the settings of the VR menu.
 
 The filter lists and libraries of others, with their licences: [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md).
 
