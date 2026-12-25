@@ -12,6 +12,8 @@ Samsung stopped supporting the Gear VR and Oculus closed its servers. **Hellmet*
 - The headset's own tracker, touchpad, Back, Home and volume keys
 - **Gear VR Controller** over Bluetooth and ordinary gamepads
 - 3D shell and a menu over any game: recenter, screenshot, volume, brightness
+- **Browser** in the headset with 180° and 360° video, keyboard and voice typing
+- A look at the room through the phone's camera, notifications as cards
 - Ordinary Android apps on a big virtual screen, VR video players such as SKYBOX
 
 ## Guides
@@ -21,6 +23,6 @@ Samsung stopped supporting the Gear VR and Oculus closed its servers. **Hellmet*
 - [Questions and answers](faq.md)
 - [How it works](how-it-works.md)
 
-Tested on Google Pixel 7, Google Pixel 8 Pro (earlier versions) and iQOO Neo3. Tried another phone? [Tell us how it went](https://github.com/Steklorez/Hellmet/issues/new/choose).
+Tested on Google Pixel 7, Google Pixel 8 Pro (earlier versions) and iQOO Neo3 (earlier versions). Tried another phone? [Tell us how it went](https://github.com/Steklorez/Hellmet/issues/new/choose).
 
 *Independent project, not affiliated with Samsung, Meta or Oculus. Games are not included.*

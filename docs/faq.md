@@ -5,7 +5,7 @@ description: Does Gear VR work without a Samsung phone? Is root needed? Which Ge
 # Questions and answers
 
 ### Does the Gear VR work with a phone that is not a Samsung?
-With Samsung's own software, no. With Hellmet, yes: it replaces the Samsung and Oculus software the headset needs. It is tested on Pixel 7, Pixel 8 Pro (earlier versions) and iQOO Neo3.
+With Samsung's own software, no. With Hellmet, yes: it replaces the Samsung and Oculus software the headset needs. It is tested on Pixel 7, Pixel 8 Pro and iQOO Neo3 (both earlier versions).
 
 ### Which Gear VR models are supported?
 Only the **SM-R324** (2017, USB-C, sold with the controller) has been tested.
@@ -26,7 +26,7 @@ Yes, over Bluetooth: *Settings → Gear VR Controller*, hold Home for 3 seconds.
 The ALVR and VRidge clients open and wait for a PC server, but streaming a game has not been tested. The headset only senses turning, not moving through the room.
 
 ### Can I watch YouTube or films?
-Yes: in VR players such as SKYBOX, or in ordinary Android apps on the big virtual screen. The big screen can also show 3D films (side by side or over-under): hold Back → *Screen* → *3D*.
+Yes: in the browser of the shell, in VR players such as SKYBOX, or in ordinary Android apps on the big virtual screen. The big screen can also show 3D films (side by side or over-under): hold Back → *Screen* → *3D*.
 
 ### Why does the picture feel "rubbery" when I turn my head?
 Samsung phones flash the screen for a very short time in headset mode. Other phones keep each frame lit longer, which the eye sees as blur.
@@ -34,8 +34,11 @@ Samsung phones flash the screen for a very short time in headset mode. Other pho
 ### Does it work on Samsung phones?
 Do not install it over the original Gear VR software. It uses the same package name, because games look for it, and would replace the original driver.
 
+### Why does it want the camera, the microphone and notifications?
+To show you the room, to type by voice and to show notifications in the headset. You can say no to each. Speech is recognised by the phone's own service, usually Google. [Details](https://github.com/Steklorez/Hellmet#what-the-new-features-see).
+
 ### Does Hellmet collect data?
-Only if you agree. Hellmet asks once whether it may send one anonymous record a day: Hellmet version, phone model, Android version and a few similar facts. No list of games, no times, no place, no files. Nothing is sent before you press "Send", and you can switch it off at any time. [Full text](https://github.com/Steklorez/Hellmet#anonymous-statistics).
+For the author, only if you agree. Hellmet asks once whether it may send one anonymous record a day: Hellmet version, phone model, Android version and a few similar facts. No list of games, no times, no place, no files. Nothing is sent before you press "Send", and you can switch it off at any time. [Full text](https://github.com/Steklorez/Hellmet#anonymous-statistics).
 
 ### Is it free? Is the source open?
 It is free and without ads. The source is not published yet.

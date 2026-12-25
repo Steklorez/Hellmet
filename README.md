@@ -25,15 +25,19 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 **Guides:** [Installation](docs/install.md) · [Game compatibility](docs/games.md) · [Questions and answers](docs/faq.md) · [How it works](docs/how-it-works.md)
 
 > [!IMPORTANT]
-> **Update to 0.12.1.** Up to 0.12 Hellmet could press "Allow" in the permission question of any app, even without the headset, and wrote notification texts into its log. Found in the code, no known case. After updating, look through the permission manager in your phone's settings. [What was wrong](CHANGELOG.md).
+> **Update from 0.12 or older.** Up to 0.12 Hellmet could press "Allow" in the permission question of any app, even without the headset, and wrote notification texts into its log. Found in the code, no known case. After updating, look through the permission manager in your phone's settings. [What was wrong](CHANGELOG.md).
 
-## New in 0.12
+## New in 0.13
 
-- ⏸ **Pause when you take the headset off:** games, videos and sound stop and go on when you put it back on. You can switch it off in the settings.
-- 📊 **Anonymous statistics, only if you agree:** they show which phones Hellmet runs on. [What is sent](#anonymous-statistics).
-- 🛠 **Fixed:** YouTube and some other apps stayed black on the big screen; old games could get the worn / taken-off state the wrong way round.
+- 🌐 **A browser inside the headset:** bookmarks, history, keyboard, 180° and 360° video, ad blocking on sites.
+- 👀 **Look around without taking the headset off:** press Back twice on the home page to see the room through the phone's camera.
+- 💬 **Notifications as a card**, in games too.
+- ⌨️ **Keyboard and voice typing on the big screen**, and ordinary apps stay in the headset.
+- 🛠 **Fixed:** on Android 16 and newer some old games could close suddenly.
 
-**In 0.11:** Russian and English, 3D films on the big screen, lying-down mode, phone check, smoother recentering.
+New permissions and data: [what the new features see](#what-the-new-features-see).
+
+**In 0.12:** pause when you take the headset off, anonymous statistics only if you agree.
 
 All changes: [CHANGELOG](CHANGELOG.md).
 
@@ -45,6 +49,8 @@ All changes: [CHANGELOG](CHANGELOG.md).
 - Headset touchpad, Back and Home buttons, side volume keys.
 - Old VR games built on the Oculus Mobile SDK (VrApi) and VR video players such as SKYBOX.
 - Regular 2D Android apps and 3D films (side by side, over-under) on a "big screen".
+- Browser: bookmarks, history, full-screen, 180° and 360° video, ad blocking by public filter lists.
+- View of the room through the phone's camera, notifications as cards, voice typing.
 - Lying-down mode and a check whether the phone suits the headset.
 - Oculus Go apps: without a controller the headset touchpad takes its place.
 - Gear VR Controller (connects over Bluetooth LE from the settings); the new motion handling is experimental.
@@ -65,6 +71,19 @@ All changes: [CHANGELOG](CHANGELOG.md).
 4. For a desk test without wearing the headset, cover the proximity sensor between the lenses (for example with tape): while it is uncovered the headset stays silent and the touchpad and buttons do not work. In normal use nothing needs to be covered.
 5. For first-time setup, open "Settings" in the shell and run "Headset test and setup".
 
+## What the new features see
+
+Hellmet has no server of its own for any of this. You can say no to each permission, everything else keeps working.
+
+- **Browser.** Sites are opened directly from your phone, as in any browser. Search words go to the search engine you choose, DuckDuckGo at first. History is off until you switch it on; history, bookmarks and site logins stay on the phone and can be cleared in the browser's settings. Google's check for dangerous sites is on and can be switched off there. The camera and your location are never given to a site; the microphone only after your yes.
+- **Ad blocking.** About once a week the browser fetches fresh filter lists from their official addresses, easylist.to and easylist-downloads.adblockplus.org. Nothing about the pages you open is sent there. Nothing is blocked on YouTube.
+- **Voice typing.** The microphone is on only while the dot is lit. Speech is turned into text by the phone's own speech service, usually Google; if the phone can do it on the device, that is used first. Hellmet stores neither sound nor text.
+- **Notification cards.** With notification access Hellmet can read the phone's notifications. It uses them only while the headset is on and does not store or send the texts. The game you are in receives the card as a finished picture. In the settings you can show only the app's name or switch cards off.
+- **Room view.** The camera is on only while you look. Nothing is recorded or sent.
+- **Ordinary apps and games.** If you have connected the big screen, Hellmet gives a game or app you open in the headset the permissions it asks for, because Android's questions cannot be answered comfortably there. You can take them back in the phone's settings.
+
+The filter lists and libraries of others, with their licences: [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md).
+
 ## Anonymous statistics
 
 At the first start of the new version Hellmet asks whether it may send one anonymous record a day. Nothing is sent until you press "Send"; without it everything works the same. The record holds: Hellmet version, phone maker and model, Android version, 64 or 32 bit, phone language, refresh rate, whether a headset was connected, whether the big screen was opened, the day of the first and the last sending. It is kept under a random number that is not linked to your name, account or phone. There is no list of games or apps, no times, no place, no files. Why: to see which phones Hellmet is needed on and what to fix first; the author may publish totals. The data is kept in Google Firebase; Google sees the IP address during sending and keeps it for a few weeks, it does not get into the statistics. The author deletes records that were not updated for 400 days. You can switch it off at any time at the bottom of the Hellmet page on the phone or in the settings of the VR menu: the data of this install is erased from the server at once, or the next time Hellmet is opened with internet. Switch it off before uninstalling: afterwards your record cannot be recognised. Responsible for the data: the author of Hellmet (Steklorez), questions through GitHub Issues.
@@ -73,13 +92,15 @@ At the first start of the new version Hellmet asks whether it may send one anony
 
 - Google Pixel 7
 - Google Pixel 8 Pro (earlier versions)
-- iQOO Neo3
+- iQOO Neo3 (earlier versions)
 
 Compatibility with other phones is not guaranteed.
 
 ## Known limitations
 
 - Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
+- The picture in the browser lags behind the head a little.
+- 0.13 has not been run on iQOO Neo3 or Pixel 8 Pro yet.
 - Of roughly 70 tested games, about 60 show a VR picture; some of them need a gamepad, internet/servers, game data files or PC streaming.
 - About 10 games do not work: some use a very old built-in VR engine, some are missing data files. Results depend on the phone.
 - iQOO Neo3: the lock screen covers the game, so unlock the phone before putting it into the headset.

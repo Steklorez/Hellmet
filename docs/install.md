@@ -17,6 +17,10 @@ description: Step by step installation of Hellmet, OTG and permission settings, 
 
 **Gear VR Controller:** *Settings → Gear VR Controller*, then hold Home on the controller for 3 seconds. No Bluetooth pairing in the phone's settings is needed.
 
+**Browser and voice typing** are in the second APK, so install all three.
+
+**Notifications as cards:** on the Hellmet page of the phone press *Give access*. **Room view:** press Back twice on the home page; Hellmet asks for the camera the first time.
+
 **Ordinary apps on the big screen** need a one-time set-up over Wi-Fi; Hellmet guides you through it.
 
 ## The headset is not detected
