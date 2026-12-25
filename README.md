@@ -41,6 +41,8 @@ New permissions and data: [what the new features see](#what-the-new-features-see
 
 **In 0.12:** pause when you take the headset off, anonymous statistics only if you agree.
 
+**In 0.13.1:** fixes for the browser (full screen, timeline, scrolling, less lag) and for the big screen; as an experiment, games made for Quest see the Gear VR Controller.
+
 All changes: [CHANGELOG](CHANGELOG.md).
 
 ## Features
@@ -102,8 +104,7 @@ Compatibility with other phones is not guaranteed.
 ## Known limitations
 
 - Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
-- The picture in the browser lags behind the head a little.
-- 0.13 has not been run on iQOO Neo3 or Pixel 8 Pro yet.
+- 0.13 and 0.13.1 have not been run on iQOO Neo3 or Pixel 8 Pro yet; the changes of 0.13.1 were checked on the desk only, not in the headset.
 - Of roughly 70 tested games, about 60 show a VR picture; some of them need a gamepad, internet/servers, game data files or PC streaming.
 - About 10 games do not work: some use a very old built-in VR engine, some are missing data files. Results depend on the phone.
 - iQOO Neo3: the lock screen covers the game, so unlock the phone before putting it into the headset.

@@ -1,5 +1,15 @@
 # Changelog / Список изменений
 
+## 0.13.1 beta — 2026-12-26
+- Браузер, YouTube: видео на весь экран и «Вокруг» больше не закрываются сами, вокруг фильма темно
+- Браузер: линия времени в видео слушается касания и движения пальца; страница листается ровно и только в одну сторону, без рывков
+- Браузер: картинка меньше отстаёт от головы
+- Большой экран больше не остаётся чёрным после того, как телефон засыпал
+- Если Hellmet закрылся с ошибкой при открытом большом экране, картинка потом не отстаёт до перезагрузки телефона
+- Проба: игры, сделанные для Quest, видят контроллер Gear VR как контроллер Quest. Рука одна, без положения в пространстве
+
+*Browser: YouTube full screen and the surround view no longer close by themselves, the timeline can be tapped and dragged, scrolling is even and keeps to one direction, the picture lags less. The big screen no longer stays black after the phone slept, and a crash of Hellmet with the big screen open no longer leaves a lagging picture until a restart. Experimental: games made for Quest see the Gear VR Controller as a Quest controller (one hand, no position in space).*
+
 ## 0.13 beta — 2026-12-25
 - Браузер в шлеме: закладки, история, клавиатура, видео 180° и 360°, блокировка рекламы на сайтах по открытым спискам
 - Осмотреться, не снимая шлем: дважды «Назад» на главной странице, комната видна через камеру телефона
