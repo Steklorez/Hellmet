@@ -43,6 +43,8 @@ New permissions and data: [what the new features see](#what-the-new-features-see
 
 **In 0.13.1:** fixes for the browser (full screen, timeline, scrolling, less lag) and for the big screen; as an experiment, games made for Quest see the Gear VR Controller.
 
+🎵 **Beat Saber 1.13.2 now starts** with the Gear VR Controller, in One Saber mode (so far tested only on a desk, on a Pixel 7). [How to set it up: Reddit](https://www.reddit.com/r/GearVR/comments/1yt8qqr/comment/19uoeop3cqx7m/).
+
 All changes: [CHANGELOG](CHANGELOG.md).
 
 ## Features
