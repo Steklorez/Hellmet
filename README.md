@@ -77,6 +77,12 @@ All changes: [CHANGELOG](CHANGELOG.md).
 4. For a desk test without wearing the headset, cover the proximity sensor between the lenses (for example with tape): while it is uncovered the headset stays silent and the touchpad and buttons do not work. In normal use nothing needs to be covered.
 5. For first-time setup, open "Settings" in the shell and run "Headset test and setup".
 
+### Play Protect blocks the installation
+
+Google warns about any app from outside Google Play that asks for notification and accessibility access. Hellmet needs them to show notifications in VR and to use the headset buttons. It never saves your notifications or messages or sends them anywhere.
+
+If you trust Hellmet, pause Play Protect (Google Play → your picture → Play Protect → settings), install it and turn Play Protect back on. This is at your own risk. To be extra safe, use a spare phone without personal data or bank apps.
+
 ## What the new features see
 
 Hellmet has no server of its own for any of this. You can say no to each permission, everything else keeps working.

@@ -23,6 +23,12 @@ description: Step by step installation of Hellmet, OTG and permission settings, 
 
 **Ordinary apps on the big screen** need a one-time set-up over Wi-Fi; Hellmet guides you through it.
 
+## Play Protect blocks the installation
+
+Google warns about any app from outside Google Play that asks for notification and accessibility access. Hellmet needs them to show notifications in VR and to use the headset buttons. It never saves your notifications or messages or sends them anywhere.
+
+If you trust Hellmet, pause Play Protect (Google Play → your picture → Play Protect → settings), install it and turn Play Protect back on. This is at your own risk. To be extra safe, use a spare phone without personal data or bank apps.
+
 ## The headset is not detected
 
 - Check OTG. Some phones switch it off when idle or after a reboot.
