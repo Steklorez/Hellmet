@@ -1,5 +1,12 @@
 # Changelog / Список изменений
 
+## 0.15.2 beta — 2026-12-28
+- Без кабеля: картинка больше не должна сама поворачиваться после получаса игры. Скорее всего, датчик телефона начинает ошибаться от нагрева; теперь Hellmet это поправляет
+- Подгонка линз: нажатие на контроллере Gear VR снова переключает глаз
+- Minecraft для Gear VR: геймпад работает как обычный геймпад, касание экрана переключает вид
+
+*Without cable: the picture should no longer turn by itself after half an hour of play. Most likely the phone's sensor starts to read wrong when it gets warm; Hellmet now corrects this. Lens fitting: a click on the Gear VR Controller changes the eye again. Minecraft for Gear VR: a gamepad works as a normal gamepad, a tap on the screen switches the view.*
+
 ## 0.15.1 beta — 2026-12-27
 - Анонимная статистика может считать ещё: режим без кабеля, плеер, браузер, геймпад, контроллер, сколько дней пользуются и сколько было сбоев. Без названий игр, фильмов и сайтов. Только после отдельного согласия; кто от статистики отказался, того не спрашивают
 
