@@ -1,5 +1,14 @@
 # Changelog / Список изменений
 
+## 0.15 beta — 2026-12-27
+- Режим «Без кабеля»: Hellmet работает на датчиках самого телефона, в Cardboard и похожих коробках или в Gear VR без разъёма. Управление касанием экрана, геймпадом или взглядом
+- Подгонка картинки под линзы с геймпада и касаниями; для режима без кабеля своя настройка, та, что для Gear VR, не меняется
+- Экраны телефона в стиле меню шлема: «Главная», «Игры», «Настройка»
+- Записи о сбоях Hellmet, 20 последних: «Настройка» → «Записи и диагностика» → «Сбои». Сами никуда не отправляются
+- Известно: при быстрых переключениях меню дважды зависло на несколько секунд, причина ещё не найдена
+
+*No-cable mode: Hellmet follows your head with the phone's own sensors, in Cardboard and similar viewers or a Gear VR without the plug; control by touch, gamepad or looking. Lens fitting by gamepad and touch, with a separate setting for this mode. The phone screens match the headset menu. Records of Hellmet's own crashes, the last 20, never sent by themselves. Known: when switching quickly, the menu hung for a few seconds twice; the cause is not found yet.*
+
 ## 0.14 beta — 2026-12-27
 Старые VR-плееры часто не запускаются на новых телефонах: они 32-битные, а телефоны уже только 64-битные. Поэтому в Hellmet теперь всё своё: плеер, файлы и браузер.
 

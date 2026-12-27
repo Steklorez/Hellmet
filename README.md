@@ -27,6 +27,13 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 > [!IMPORTANT]
 > **Update from 0.12 or older.** Up to 0.12 Hellmet could press "Allow" in the permission question of any app, even without the headset, and wrote notification texts into its log. Found in the code, no known case. After updating, look through the permission manager in your phone's settings. [What was wrong](CHANGELOG.md).
 
+## New in 0.15
+
+- 📱 **No cable:** Hellmet follows your head with the phone's own sensors. For Cardboard and similar viewers, or a Gear VR with the phone not plugged in. Control by touching the screen, a Bluetooth gamepad, or by looking.
+- 🔍 **Fit the picture to your lenses** by gamepad; the setting for Gear VR stays as it is.
+- 🎨 **New phone screens** in the style of the headset menu.
+- 🧾 **Crash records:** the last 20, only on your phone until you share one.
+
 ## New in 0.14
 
 Many old VR players no longer start on new phones: they are 32-bit, and the phones are 64-bit only. So Hellmet now brings its own.
@@ -77,7 +84,7 @@ All changes: [CHANGELOG](CHANGELOG.md).
 
 ## Requirements
 
-- A Samsung Gear VR SM-R324 headset and a phone with USB-C and USB OTG (host mode) support.
+- A Samsung Gear VR SM-R324 headset, or another viewer for the no-cable mode (needs a gyroscope in the phone; tried so far only in a Gear VR), and a phone with USB-C and USB OTG (host mode) support.
 - 64-bit phones run 64-bit games. Old 32-bit games need a phone with 32-bit support (for example Android 13 or lower) or a special rooted setup.
 - A modern Android version (on Android 14+ the system shows warnings about old apps; the driver dismisses them automatically inside the headset).
 
@@ -125,7 +132,7 @@ Compatibility with other phones is not guaranteed.
 ## Known limitations
 
 - Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
-- 0.13, 0.13.1 and 0.14 have not been run on iQOO Neo3 or Pixel 8 Pro yet; the last changes of 0.14 were checked on the desk only, not in the headset.
+- 0.13 to 0.15 have not been run on iQOO Neo3 yet; on Pixel 8 Pro only the no-cable mode was tried. Lens fitting by gamepad and the last changes of 0.14 were checked on the desk only, not in the headset.
 - Player: 3D discs show no subtitles of their own yet; old subtitles in a Russian Windows encoding inside an mkv come out garbled (a separate subtitle file is fine); some 4K films stand still for a few seconds after a jump.
 - Of roughly 70 tested games, about 60 show a VR picture; some of them need a gamepad, internet/servers, game data files or PC streaming.
 - About 10 games do not work: some use a very old built-in VR engine, some are missing data files. Results depend on the phone.
