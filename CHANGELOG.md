@@ -1,5 +1,10 @@
 # Changelog / Список изменений
 
+## 0.15.1 beta — 2026-12-27
+- Анонимная статистика может считать ещё: режим без кабеля, плеер, браузер, геймпад, контроллер, сколько дней пользуются и сколько было сбоев. Без названий игр, фильмов и сайтов. Только после отдельного согласия; кто от статистики отказался, того не спрашивают
+
+*Anonymous statistics can also count: the no-cable mode, player, browser, gamepad, controller, number of days used and number of crashes. No names of games, films or sites. Only after you agree to it separately; if you refused statistics, you are not asked.*
+
 ## 0.15 beta — 2026-12-27
 - Режим «Без кабеля»: Hellmet работает на датчиках самого телефона, в Cardboard и похожих коробках или в Gear VR без разъёма. Управление касанием экрана, геймпадом или взглядом
 - Подгонка картинки под линзы с геймпада и касаниями; для режима без кабеля своя настройка, та, что для Gear VR, не меняется
