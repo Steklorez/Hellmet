@@ -26,7 +26,7 @@ Yes, over Bluetooth: *Settings → Gear VR Controller*, hold Home for 3 seconds.
 The ALVR and VRidge clients open and wait for a PC server, but streaming a game has not been tested. The headset only senses turning, not moving through the room.
 
 ### Can I watch YouTube or films?
-Yes: in the browser of the shell, in VR players such as SKYBOX, or in ordinary Android apps on the big virtual screen. The big screen can also show 3D films (side by side or over-under): hold Back → *Screen* → *3D*.
+Yes: films in the built-in player (Files tab), YouTube in the browser of the shell, in VR players such as SKYBOX if your phone can run them, or in ordinary Android apps on the big virtual screen. The big screen can also show 3D films (side by side or over-under): hold Back → *Screen* → *3D*.
 
 ### Why does the picture feel "rubbery" when I turn my head?
 Samsung phones flash the screen for a very short time in headset mode. Other phones keep each frame lit longer, which the eye sees as blur.

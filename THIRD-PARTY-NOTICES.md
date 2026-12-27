@@ -30,4 +30,13 @@ The authors of the lists have nothing to do with Hellmet and do not endorse it.
   THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 - Noto Sans (letters of the VR menu for old games). SIL Open Font License 1.1, text in the SystemActivities package
 
+- smbj 0.15.0, asn-one 0.6.0. Copyright Jeroen van Erp and contributors. https://github.com/hierynomus  Apache License 2.0
+- MBassador 1.3.2. Copyright (c) 2012 Benjamin Diedrichsen. SLF4J API 2.0.18. Copyright (c) 2004-2022 QOS.ch Sarl. MIT License
+- edge264 (3D discs). https://github.com/tvlabs/edge264  BSD 3-Clause, text in the Hellmet package
+
+## Film player
+
+Uses mpv and FFmpeg (LGPL), with libplacebo, FriBidi, libass, FreeType, HarfBuzz, libunibreak, dav1d and fast_float. Separate, replaceable libraries, built without GPL or non-free parts.
+Sources, patches, build scripts and how to put your own libraries in: https://github.com/Steklorez/hellmet-media-libs/releases/tag/mpv-0.42.0-ffmpeg-9.1-1
+
 The full texts of the Apache License 2.0, the LGPL 3.0 and the GPL 3.0 are inside the APKs, in assets/licences.

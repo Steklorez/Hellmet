@@ -12,6 +12,7 @@ Samsung stopped supporting the Gear VR and Oculus closed its servers. **Hellmet*
 - The headset's own tracker, touchpad, Back, Home and volume keys
 - **Gear VR Controller** over Bluetooth and ordinary gamepads
 - 3D shell and a menu over any game: recenter, screenshot, volume, brightness
+- **Built-in film player and Files**: 2D, 3D, 180°, 360°, 3D disc images, from the phone or the home network
 - **Browser** in the headset with 180° and 360° video, keyboard and voice typing
 - A look at the room through the phone's camera, notifications as cards
 - Ordinary Android apps on a big virtual screen, VR video players such as SKYBOX

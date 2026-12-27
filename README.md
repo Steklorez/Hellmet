@@ -27,6 +27,17 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 > [!IMPORTANT]
 > **Update from 0.12 or older.** Up to 0.12 Hellmet could press "Allow" in the permission question of any app, even without the headset, and wrote notification texts into its log. Found in the code, no known case. After updating, look through the permission manager in your phone's settings. [What was wrong](CHANGELOG.md).
 
+## New in 0.14
+
+Many old VR players no longer start on new phones: they are 32-bit, and the phones are 64-bit only. So Hellmet now brings its own.
+
+- 🎬 **Built-in film player:** 2D, 3D, 180° and 360°, nearly any video, sound and subtitle format; flat or curved screen that remembers its place and size.
+- 📁 **Files:** films on the phone and on a computer in your home network.
+- 💿 **3D disc images (.iso)** play directly (64-bit phone, Android 10 or newer).
+- ✋ **Move the screen:** rest a finger on the touchpad and turn your head. Hold Home to bring it back.
+- 🎮 **Player and Files by gamepad alone.**
+- ℹ️ **About:** version and the official download link, one press on the version number.
+
 ## New in 0.13
 
 - 🌐 **A browser inside the headset:** bookmarks, history, keyboard, 180° and 360° video, ad blocking on sites.
@@ -53,7 +64,8 @@ All changes: [CHANGELOG](CHANGELOG.md).
 - Menu over any game (long Back or short Home): recenter (the big middle button: look straight ahead and press), screenshot, volume, brightness, exit.
 - Low-latency head tracking.
 - Headset touchpad, Back and Home buttons, side volume keys.
-- Old VR games built on the Oculus Mobile SDK (VrApi) and VR video players such as SKYBOX.
+- Old VR games built on the Oculus Mobile SDK (VrApi) and VR video players such as SKYBOX (if the phone can run them).
+- Built-in film player and Files: films from the phone and from the home network, 2D, 3D, 180°, 360°, 3D disc images.
 - Regular 2D Android apps and 3D films (side by side, over-under) on a "big screen".
 - Browser: bookmarks, history, full-screen, 180° and 360° video, ad blocking by public filter lists.
 - View of the room through the phone's camera, notifications as cards, voice typing.
@@ -93,6 +105,7 @@ Hellmet has no server of its own for any of this. You can say no to each permiss
 - **Notification cards.** With notification access Hellmet can read the phone's notifications. It uses them only while the headset is on and does not store or send the texts. The game you are in receives the card as a finished picture. In the settings you can show only the app's name or switch cards off.
 - **Room view.** The camera is on only while you look. Nothing is recorded or sent.
 - **Permissions of games and apps.** If you have connected the big screen, Hellmet gives a VR game access to files and media before it starts: many old games do not run without it, and in VR nobody can answer Android's question. For the microphone and the camera it asks you first, separately for each game. Location, contacts, messages, calls, calendar and the like it never gives by itself. An ordinary app on the big screen gets nothing by itself: you answer Android's question. Up to 0.12.1 Hellmet gave an opened game or app everything it asked for; those permissions stay until you take them back in the phone's settings.
+- **Files and player.** To see films on the phone Hellmet asks for access to all files; it only lists and plays what you open. Without it the films from your computer still work. The password of a computer you add is stored encrypted on the phone. Files, names and positions are not sent anywhere.
 - **New version.** Once a day Hellmet asks GitHub for the newest version number; as with any connection, GitHub sees your IP address. Nothing else is sent and nothing is downloaded by itself. You can switch it off in the settings of the VR menu.
 
 The filter lists and libraries of others, with their licences: [THIRD-PARTY-NOTICES](THIRD-PARTY-NOTICES.md).
@@ -112,7 +125,8 @@ Compatibility with other phones is not guaranteed.
 ## Known limitations
 
 - Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
-- 0.13 and 0.13.1 have not been run on iQOO Neo3 or Pixel 8 Pro yet; the changes of 0.13.1 were checked on the desk only, not in the headset.
+- 0.13, 0.13.1 and 0.14 have not been run on iQOO Neo3 or Pixel 8 Pro yet; the last changes of 0.14 were checked on the desk only, not in the headset.
+- Player: 3D discs show no subtitles of their own yet; old subtitles in a Russian Windows encoding inside an mkv come out garbled (a separate subtitle file is fine); some 4K films stand still for a few seconds after a jump.
 - Of roughly 70 tested games, about 60 show a VR picture; some of them need a gamepad, internet/servers, game data files or PC streaming.
 - About 10 games do not work: some use a very old built-in VR engine, some are missing data files. Results depend on the phone.
 - iQOO Neo3: the lock screen covers the game, so unlock the phone before putting it into the headset.
@@ -154,3 +168,7 @@ Hellmet is free and ad-free. If you want to say thanks for its development, you 
 </table>
 
 <p align="center"><sub>Scan a QR code with another phone, or click the button to open the link here.</sub></p>
+
+## Terms
+
+Free to use. You may pass on the unchanged APKs with a link to this page; changed copies and sales are not allowed. Full text: [LICENSE](LICENSE.md). Uses mpv and FFmpeg (LGPL), [sources](https://github.com/Steklorez/hellmet-media-libs/releases/tag/mpv-0.42.0-ffmpeg-9.1-1).

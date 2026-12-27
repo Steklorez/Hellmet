@@ -1,5 +1,21 @@
 # Changelog / Список изменений
 
+## 0.14 beta — 2026-12-27
+Старые VR-плееры часто не запускаются на новых телефонах: они 32-битные, а телефоны уже только 64-битные. Поэтому в Hellmet теперь всё своё: плеер, файлы и браузер.
+
+- Встроенный плеер: обычные фильмы, 3D, 180° и 360°; почти любые видео, звук и субтитры. Экран плоский или изогнутый, его можно двигать и увеличивать, Hellmet это запоминает
+- Вкладка «Файлы»: фильмы с телефона и с компьютера по домашней сети
+- 3D-диски (образы .iso) открываются прямо в плеере. Нужен 64-битный телефон с Android 10 или новее
+- Экран можно передвинуть: держите палец на тачпаде и поверните голову. Работает в меню, браузере, плеере и программах на большом экране. Долгое «Домой» возвращает всё перед вами
+- Вкладки меню теперь слева, одной кнопкой их можно вернуть вниз
+- Плеер и «Файлы» полностью управляются геймпадом. В меню «Start» теперь выравнивает экран, быстрое меню открывает «Select»
+- «О программе»: версия, проверка обновлений и ссылка на официальную страницу. Открывается нажатием на номер версии или на значок GitHub
+- Новое разрешение: доступ ко всем файлам, чтобы видеть фильмы на телефоне. Без него остальное работает
+- Приложение стало больше, около 30 МБ: внутри библиотеки плеера
+- Использует mpv и FFmpeg (LGPL), исходники: https://github.com/Steklorez/hellmet-media-libs/releases/tag/mpv-0.42.0-ffmpeg-9.1-1
+
+*Many old VR players no longer start on new phones: they are 32-bit, and the phones are 64-bit only. So Hellmet now brings its own player, files and browser. New: a built-in player (2D, 3D, 180° and 360°, nearly any video, sound and subtitle format); a Files tab for films on the phone and on a computer in the home network; 3D disc images (.iso) play directly (64-bit phone, Android 10 or newer). Rest a finger on the touchpad and turn your head to move the screen, hold Home to bring it back. The menu tabs are at the left now, one button moves them down. The player and Files work by gamepad alone; in the menu Start now aligns the view and Select opens the quick menu. An About window with the version and the official download link. New permission: access to all files, to see the films on your phone; the rest works without it. The app has grown to about 30 MB. Uses mpv and FFmpeg (LGPL), sources: https://github.com/Steklorez/hellmet-media-libs/releases/tag/mpv-0.42.0-ffmpeg-9.1-1*
+
 ## 0.13.1 beta — 2026-12-26
 - Браузер, YouTube: видео на весь экран и «Вокруг» больше не закрываются сами, вокруг фильма темно
 - Браузер: линия времени в видео слушается касания и движения пальца; страница листается ровно и только в одну сторону, без рывков
