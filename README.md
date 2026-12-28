@@ -27,6 +27,23 @@ Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on *
 > [!IMPORTANT]
 > **Update from 0.12 or older.** Up to 0.12 Hellmet could press "Allow" in the permission question of any app, even without the headset, and wrote notification texts into its log. Found in the code, no known case. After updating, look through the permission manager in your phone's settings. [What was wrong](CHANGELOG.md).
 
+## No Gear VR headset?
+
+Hellmet works without one: **any box with lenses** will do, such as Cardboard or a "VR Box".
+
+1. Install Hellmet and press **Without cable** on the phone.
+2. Put the phone into the viewer. The phone's own sensors follow your head.
+3. Control it by touching the screen, with a Bluetooth gamepad, or by looking.
+4. Fit the picture to your lenses once, in the Hellmet settings.
+
+## New in 0.16
+
+- 🕹 **Joy-Con as two hands:** the left and right Nintendo Switch controllers in Quest games such as Beat Saber, sticks included.
+- 🎮 **DualShock 4 as a pointer:** aim the ray with the gamepad itself. You can connect two controllers and choose the main one.
+- 💻 **ALVR Client (a separate app, optional):** SteamVR games from your PC in your Gear VR. [How to set it up](https://steklorez.github.io/Hellmet/pc-vr.html).
+- 📺 **Media servers of the home network (DLNA)** in the Files tab: network drives, Plex, routers.
+- 🛠 **Fixed:** Russian subtitles inside mkv files, dragging a web video's time line with the ray; a likely cause of the menu hanging after a game is removed.
+
 ## New in 0.15
 
 - 📱 **No cable:** Hellmet follows your head with the phone's own sensors. For Cardboard and similar viewers, or a Gear VR with the phone not plugged in. Control by touching the screen, a Bluetooth gamepad, or by looking.
@@ -132,8 +149,8 @@ Compatibility with other phones is not guaranteed.
 ## Known limitations
 
 - Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
-- 0.13 to 0.15 have not been run on iQOO Neo3 yet; on Pixel 8 Pro only the no-cable mode was tried. Lens fitting by gamepad and the last changes of 0.14 were checked on the desk only, not in the headset.
-- Player: 3D discs show no subtitles of their own yet; old subtitles in a Russian Windows encoding inside an mkv come out garbled (a separate subtitle file is fine); some 4K films stand still for a few seconds after a jump.
+- 0.13 to 0.16 have not been run on iQOO Neo3 yet; on Pixel 8 Pro only the no-cable mode was tried. Lens fitting by gamepad and the last changes of 0.14 were checked on the desk only, not in the headset.
+- Player: 3D discs show no subtitles of their own yet; some 4K films stand still for a few seconds after a jump.
 - Of roughly 70 tested games, about 60 show a VR picture; some of them need a gamepad, internet/servers, game data files or PC streaming.
 - About 10 games do not work: some use a very old built-in VR engine, some are missing data files. Results depend on the phone.
 - iQOO Neo3: the lock screen covers the game, so unlock the phone before putting it into the headset.

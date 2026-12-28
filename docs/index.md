@@ -10,7 +10,9 @@ Samsung stopped supporting the Gear VR and Oculus closed its servers. **Hellmet*
 
 - Old **Oculus Gear VR games** (Oculus Mobile SDK / VrApi) and **Oculus Go apps**
 - The headset's own tracker, touchpad, Back, Home and volume keys
-- **Gear VR Controller** over Bluetooth and ordinary gamepads
+- **No Gear VR? Any box with lenses works too:** the phone's own sensors follow your head
+- **SteamVR games from your PC** with the optional ALVR Client app: [set-up guide](pc-vr.html)
+- **Gear VR Controller**, Joy-Con pair, DualShock 4 over Bluetooth and ordinary gamepads
 - 3D shell and a menu over any game: recenter, screenshot, volume, brightness
 - **Built-in film player and Files**: 2D, 3D, 180°, 360°, 3D disc images, from the phone or the home network
 - **Browser** in the headset with 180° and 360° video, keyboard and voice typing

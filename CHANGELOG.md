@@ -1,5 +1,14 @@
 # Changelog / Список изменений
 
+## 0.16 beta — 2026-12-28
+- Joy-Con как две руки в играх для Quest, вместе со стиками; DualShock 4 как указка; два контроллера сразу
+- ALVR Client, отдельное приложение по желанию: игры SteamVR с компьютера
+- «Файлы»: медиасерверы домашней сети (DLNA)
+- Плеер: русские субтитры в кодировке Windows внутри mkv читаются. Браузер: перемотку видео можно тянуть лучом
+- Меню: убрана вероятная причина зависания на несколько секунд после игры
+
+*Joy-Con as two hands in Quest games, sticks included; DualShock 4 as a pointer; two controllers at once. ALVR Client, a separate optional app: SteamVR games from your PC. Files: media servers of the home network (DLNA). Player: Russian subtitles in a Windows encoding inside mkv files are readable. Browser: a video's time line can be dragged with the ray. Menu: a likely cause of hanging for some seconds after a game is removed.*
+
 ## 0.15.2 beta — 2026-12-28
 - Без кабеля: картинка больше не должна сама поворачиваться после получаса игры. Скорее всего, датчик телефона начинает ошибаться от нагрева; теперь Hellmet это поправляет
 - Подгонка линз: нажатие на контроллере Gear VR снова переключает глаз

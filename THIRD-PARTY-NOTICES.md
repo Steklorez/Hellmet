@@ -40,3 +40,10 @@ Uses mpv and FFmpeg (LGPL), with libplacebo, FriBidi, libass, FreeType, HarfBuzz
 Sources, patches, build scripts and how to put your own libraries in: https://github.com/Steklorez/hellmet-media-libs/releases/tag/mpv-0.42.0-ffmpeg-9.1-1
 
 The full texts of the Apache License 2.0, the LGPL 3.0 and the GPL 3.0 are inside the APKs, in assets/licences.
+
+## ALVR Client (separate, optional app)
+
+- ALVR client library 21.0.0-dev17 (nightly 2026.12.22), unchanged. Copyright (c) 2018-2019 polygraphene, (c) 2020-2024 alvr-org. https://github.com/alvr-org/ALVR  MIT License
+- The Rust packages inside it, mostly MIT or Apache License 2.0; Symphonia (https://github.com/pdeljanov/Symphonia), unchanged, under Mozilla Public License 2.0
+
+The full list with all licence texts is in the app under "Licences". ALVR Client is our own program: the authors of ALVR have nothing to do with it and do not endorse it. SteamVR is a trademark of Valve; Hellmet is not affiliated with Valve.
