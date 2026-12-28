@@ -1,5 +1,13 @@
 # Changelog / Список изменений
 
+## 0.16.1 beta — 2026-12-28
+- Меню больше не замирает, когда шлем подключают при включённом Joy-Con или геймпаде с гироскопом: причина найдена и убрана
+- Joy-Con: рука меньше отстаёт и меньше уплывает, когда прерывается связь по Bluetooth. Перед первой игрой положите оба на стол секунд на 10
+- Сброс луча: кнопки можно выбрать для каждого вида джойстика, у Joy-Con сначала L + R. Beat Saber: после сброса сабля должна смотреть прямо
+- Проверено на столе и на записях движений, в игре ещё нет
+
+*The menu no longer freezes when the headset is plugged in with a Joy-Con or a gyroscope gamepad switched on: the cause has been found and removed. Joy-Con: the hand lags and drifts less when the Bluetooth link breaks up; put both on a table for about 10 seconds before the first game. Ray reset: choose the buttons for each kind of controller, Joy-Con start with L + R. Beat Saber: the sabre should point straight ahead after a reset. Checked on the desk and on recordings of movement, not in a game yet.*
+
 ## 0.16 beta — 2026-12-28
 - Joy-Con как две руки в играх для Quest, вместе со стиками; DualShock 4 как указка; два контроллера сразу
 - ALVR Client, отдельное приложение по желанию: игры SteamVR с компьютера
