@@ -150,6 +150,7 @@ Compatibility with other phones is not guaranteed.
 
 ## Known limitations
 
+- Hellmet is made for Gear VR and Oculus Go games. Quest games are only an experiment, and many will not start. Newer ones mostly use OpenXR, which is not supported yet, only planned.
 - Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
 - 0.13 to 0.16.1 have not been run on iQOO Neo3 yet; on Pixel 8 Pro only the no-cable mode was tried. Lens fitting by gamepad and the last changes of 0.14 were checked on the desk only, not in the headset.
 - Player: 3D discs show no subtitles of their own yet; some 4K films stand still for a few seconds after a jump.
