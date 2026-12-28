@@ -144,6 +144,7 @@ Hellmet asks whether it may send one anonymous record a day. Nothing is sent unt
 - Google Pixel 7
 - Google Pixel 8 Pro (earlier versions)
 - iQOO Neo3 (earlier versions)
+- Samsung Galaxy M31s and A32 4G, without a Gear VR, in a "VR Box" ([user report](https://github.com/Steklorez/Hellmet/issues/5), 0.16.1)
 
 Compatibility with other phones is not guaranteed.
 

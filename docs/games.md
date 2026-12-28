@@ -32,6 +32,15 @@ A Night Sky · Affected · Angry Birds VR · Apollo 11 · Augmented Empire · Ba
 
 **Video and tools:** SKYBOX VR Player · Pigasus · YouTube VR · GizmoVR · Firefox Reality · Moonlight for Go · ALVR and VRidge clients (need a PC server)
 
+## Reported by users
+
+Not checked by us.
+
+| Game | Result | Phone and headset |
+|---|---|---|
+| Gun Club 3 VR, Moon Adventure, Virtual Virtual Reality, Firefox Reality | Work | Samsung Galaxy M31s (Android 12) and A32 4G, "VR Box" without a Gear VR, Gear VR Controller, Hellmet 0.16.1 ([report](https://github.com/Steklorez/Hellmet/issues/5)) |
+| Beat Saber (version adapted for Gear VR) | Works with one controller | The same |
+
 ## Known problems
 
 | Game | What happens |

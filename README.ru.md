@@ -145,6 +145,7 @@ Hellmet спрашивает, можно ли раз в день отправл�
 - Google Pixel 7
 - Google Pixel 8 Pro (более ранние версии)
 - iQOO Neo3 (более ранние версии)
+- Samsung Galaxy M31s и A32 4G, без Gear VR, в очках «VR Box» ([отчёт пользователя](https://github.com/Steklorez/Hellmet/issues/5), 0.16.1)
 
 Совместимость с другими телефонами не гарантируется.
 
