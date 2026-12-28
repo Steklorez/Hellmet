@@ -43,7 +43,22 @@ Hellmet works without one: **any box with lenses** will do, such as Cardboard or
 - 💻 **ALVR Client (a separate app, optional):** SteamVR games from your PC in your Gear VR. [How to set it up](https://steklorez.github.io/Hellmet/pc-vr.html).
 - 📺 **Media servers of the home network (DLNA)** in the Files tab: network drives, Plex, routers.
 - 🛠 **Fixed:** Russian subtitles inside mkv files, dragging a web video's time line with the ray; a likely cause of the menu hanging after a game is removed.
+- 🕹 **0.16.2:** Joy-Con work in ordinary games too, both together as one gamepad (Minecraft, Pinball FX2 VR). [How to prepare Joy-Con](#joy-con).
 - 🔧 **0.16.1:** the menu no longer freezes when the headset is plugged in with a Joy-Con or a gyroscope gamepad switched on; Joy-Con lag and drift less; you can choose the buttons that reset the ray.
+
+## Joy-Con
+1. Pair both controllers with the phone over Bluetooth.
+2. Open Hellmet in the headset and agree to call the phone "Nintendo". Without this the hand lags. The old name can be brought back in the list of controllers.
+3. Reconnect the controllers: press the small round button on the side briefly, then any other button.
+4. Put both on a table for about 10 seconds with the headset on.
+
+| Button | Gear VR and Go games | Quest games |
+|---|---|---|
+| A, B, X, Y | as printed | A and Y are A, B and X are B |
+| Plus / minus | Start / Back | the game's menu |
+| ZL, ZR | triggers | triggers |
+| Home | Hellmet menu, 1 second resets the direction | the same |
+| L + R, held | ray reset | ray reset |
 
 ## New in 0.15
 
