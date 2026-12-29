@@ -1,5 +1,8 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Joy-Con drift to the side / Joy-Con уводит в сторону
+    url: https://github.com/Steklorez/Hellmet#why-do-joy-con-drift-to-the-side-in-vr
+    about: A limit of the Joy-Con's own sensor, and what helps / Ограничение датчика самих Joy-Con и что помогает
   - name: Questions and answers / Вопросы и ответы
     url: https://steklorez.github.io/Hellmet/faq
     about: Look here first / Сначала посмотрите здесь

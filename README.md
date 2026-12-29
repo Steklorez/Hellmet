@@ -47,7 +47,7 @@ Hellmet works without one: **any box with lenses** will do, such as Cardboard or
 - 🛠 **Fixed:** Russian subtitles inside mkv files, dragging a web video's time line with the ray; a likely cause of the menu hanging after a game is removed.
 - 🧭 **0.16.6:** "straight ahead" creeps less; an even 60 frames when the phone is warm; the Gear VR Controller can be disconnected in a game; quicker ray reset for Joy-Con.
 - 🎮 **0.16.5:** controllers do not lag any more; plus or minus of the Joy-Con pauses Beat Saber.
-- 🕹 **0.16.2:** Joy-Con work in ordinary games too, both together as one gamepad (Minecraft, Pinball FX2 VR). [How to prepare Joy-Con](#joy-con).
+- 🕹 **0.16.2:** Joy-Con work in ordinary games too, both together as one gamepad (Minecraft, Pinball FX2 VR). [How to prepare Joy-Con](#joy-con), [why they drift](#why-do-joy-con-drift-to-the-side-in-vr).
 - 🔧 **0.16.1:** the menu no longer freezes when the headset is plugged in with a Joy-Con or a gyroscope gamepad switched on; Joy-Con lag and drift less; you can choose the buttons that reset the ray.
 
 ## Joy-Con
@@ -63,6 +63,15 @@ Hellmet works without one: **any box with lenses** will do, such as Cardboard or
 | ZL, ZR | triggers | triggers |
 | Home | Hellmet menu, 1 second resets the direction | the same |
 | L + R, held | ray reset | ray reset |
+
+### Why do Joy-Con drift to the side in VR?
+The sabres or rays slowly turn away or cross after a few minutes. **This is a limit of the Joy-Con's own motion sensor. Hellmet can reduce it, but not remove it.**
+
+- The motion sensor in a Joy-Con (by its data an [LSM6DS3](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering/blob/master/imu_sensor_notes.md)) has a zero point that moves as it warms up, for example in your hand. The maker of these sensors gives [about 0.05° per second for every °C](https://community.st.com/mems-sensors-48/temperature-impact-over-gyroscope-zero-level-offset-36502), so a few degrees of warmth can turn the ray by several degrees a minute.
+- A Joy-Con has no compass, so nothing tells it where "straight ahead" is. Other programs [see the same drift](https://github.com/matiaspalmac/everything-imu), and people who use Joy-Con for VR [write about resetting every 5 minutes](https://steamcommunity.com/app/1366950/discussions/0/3039354010654873086).
+- Controllers made for VR are corrected all the time by cameras. A Joy-Con is not.
+
+**What helps:** hold L + R with both hands pointing straight ahead: this resets the ray. Before playing, warm the controllers in your hands for a couple of minutes, then leave them still on a table for 10 seconds.
 
 ## New in 0.15
 
