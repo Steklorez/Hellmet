@@ -43,7 +43,7 @@ Hellmet works without one: **any box with lenses** will do, such as Cardboard or
 - 💻 **ALVR Client (a separate app, optional):** SteamVR games from your PC in your Gear VR. [How to set it up](https://steklorez.github.io/Hellmet/pc-vr.html).
 - 📺 **Media servers of the home network (DLNA)** in the Files tab: network drives, Plex, routers.
 - 🛠 **Fixed:** Russian subtitles inside mkv files, dragging a web video's time line with the ray; a likely cause of the menu hanging after a game is removed.
-- 🎮 **0.16.4:** the DualShock 4 touch surface works as the headset's touchpad.
+- 🎮 **0.16.5:** controllers do not lag any more; plus or minus of the Joy-Con pauses Beat Saber.
 - 🕹 **0.16.2:** Joy-Con work in ordinary games too, both together as one gamepad (Minecraft, Pinball FX2 VR). [How to prepare Joy-Con](#joy-con).
 - 🔧 **0.16.1:** the menu no longer freezes when the headset is plugged in with a Joy-Con or a gyroscope gamepad switched on; Joy-Con lag and drift less; you can choose the buttons that reset the ray.
 
