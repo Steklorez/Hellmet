@@ -12,6 +12,8 @@
 [![Latest release](https://img.shields.io/github/v/release/Steklorez/Hellmet?include_prereleases)](https://github.com/Steklorez/Hellmet/releases)
 [![Downloads](https://img.shields.io/github/downloads/Steklorez/Hellmet/total)](https://github.com/Steklorez/Hellmet/releases)
 
+### [🛒 Hellmet на itch.io: назовите свою цену (можно $0)](https://steklorez.itch.io/hellmet)
+
 ### [⬇ Скачать Hellmet (APK)](https://github.com/Steklorez/Hellmet/releases)
 
 <p align="center"><img src="assets/overview.png" width="900" alt="Hellmet screenshots"></p>
