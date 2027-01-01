@@ -1,5 +1,17 @@
 # Changelog / Список изменений
 
+## 0.17.1 beta — 2027-01-01
+- Open Saber и Open Saber Plus с Joy-Con: мечи больше не задраны вверх, они смотрят туда же, куда джойстик. В меню Hellmet поверх игры (держать Home) появился «Наклон контроллеров» с кнопками − и +, для каждой игры запоминается свой
+- Home на Joy-Con в игре: один раз – выход в Hellmet, ещё раз – обратно в игру; дважды – сцена прямо перед вами; держать – меню Hellmet. В играх для Quest L + R выравнивает только джойстики
+- Игра, из которой вышли, ждёт на главной странице: «Продолжить» или «Закрыть». Открыта только одна игра, новая закрывает прежнюю
+- Игры для Quest: B больше не открывает меню Hellmet, плюс и минус – меню самой игры; в Open Saber они ставят паузу. Quake3Quest не зависает при возвращении
+- Стики Joy-Con: если стик в покое стоит чуть в стороне, Hellmet это учитывает
+- Движение по комнате: после потери камеры рост возвращается сам (проверено на компьютере, в шлеме ещё нет)
+- Наклон, новые нажатия Home и правило одной игры проверены на Pixel 7 на столе с имитацией джойстиков, с настоящими Joy-Con в шлеме ещё нет
+- Joy-Con передают только поворот рук: в игры с луком и похожие с ними играть нельзя
+
+*Open Saber and Open Saber Plus with Joy-Con: the sabers no longer tilt upwards, they point where the controller points. New in the Hellmet menu over a game (hold Home): Controller tilt with − and +, remembered for each game. Joy-Con Home in a game: once = out to Hellmet, once more = back into the game; twice = the scene straight ahead; held = Hellmet's menu. In Quest games L + R straightens the controllers only. The game you left waits on the home page with Resume and Close; only one game stays open, a new one closes the first. Quest games: B no longer opens Hellmet's menu, plus and minus are the game's own menu and pause Open Saber; Quake3Quest no longer hangs when you return. A Joy-Con stick that rests a little off its middle is allowed for. Room movement: your height comes back by itself after the camera lost its place (checked on a PC, not in the headset yet). The tilt, the new Home button and the one-game rule were checked on a Pixel 7 on the desk with simulated controllers, not with real Joy-Con in the headset yet. Joy-Con give only the rotation of the hands: bow games and the like are not playable with them.*
+
 ## 0.17 beta — 2027-01-01
 - Движение по комнате (проба): в играх для Quest видны шаги, наклоны и приседания, за местом головы следит камера телефона через Google ARCore. Включается только после вашего «Да». Проверено только на Pixel 7; телефон греется сильнее, возможны небольшие рывки
 - Joy-Con: короткий урок при первом подключении; Hellmet учится на сбросах луча и поправляет увод. Home в игре: коротко – выход в Hellmet, держать – игра прямо

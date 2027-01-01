@@ -15,7 +15,7 @@ Hellmet is a free driver and VR shell: put the phone into the headset and play y
 [![Latest release](https://img.shields.io/github/v/release/Steklorez/Hellmet?include_prereleases)](https://github.com/Steklorez/Hellmet/releases)
 [![Downloads](https://img.shields.io/github/downloads/Steklorez/Hellmet/total)](https://github.com/Steklorez/Hellmet/releases)
 
-[What you need](#what-you-need) · [Install](#installation) · [New in 0.17](#new-in-017) · [Quest games](#quest-games-an-experiment) · [What does not work](#known-limitations) · [FAQ](#faq) · [Support](#support-the-project)
+[What you need](#what-you-need) · [Install](#installation) · [New in 0.17.1](#new-in-0171) · [Quest games](#quest-games-an-experiment) · [What does not work](#known-limitations) · [FAQ](#faq) · [Support](#support-the-project)
 
 <p align="center"><img src="assets/overview.png" width="900" alt="Hellmet home page, list of games, menu over a game and settings"></p>
 
@@ -63,11 +63,19 @@ If you trust Hellmet, pause Play Protect (Google Play → your picture → Play 
 
 </details>
 
-## New in 0.17
+## New in 0.17.1
+
+- ⚔ **Open Saber and Open Saber Plus with Joy-Con:** the sabers no longer tilt upwards, they point where the controller points. New in the Hellmet menu over a game (hold Home): *Controller tilt* with − and +, remembered for each game.
+- 🏠 **Joy-Con Home in a game:** once = out to Hellmet, and once more = back into the game; twice = the scene straight ahead; held = Hellmet's menu. L + R straightens the controllers only.
+- ⏸ **The game you left** waits on the home page with *Resume* and *Close*. Only one game stays open: starting another one closes the first.
+- 🎮 **B is the game's own** in Quest games: holding it no longer opens Hellmet's menu. Plus and minus are the game's own menu.
+
+The tilt, the new Home button and the one-game rule were checked on a Pixel 7 on the desk with simulated controllers, not with real Joy-Con in the headset yet.
+
+### New in 0.17
 
 - 🚶 **Room movement (experimental):** Quest games follow your steps, leaning and crouching by the phone's rear camera. Off until you say yes. You cannot see the real room: clear the space first, and stop if you feel unwell. [Room movement](#room-movement).
 - 🎓 **Joy-Con:** a short lesson when they are first connected; Hellmet learns from your ray resets and corrects the drift.
-- 🏠 **Joy-Con Home in a game:** short = out to Hellmet, held for a second = the game straight ahead.
 - 🧪 **OpenXR games:** a first try. Many free Quest games show a picture; they were not played in the headset. [Quest games](#quest-games-an-experiment).
 
 ### Room movement
@@ -82,17 +90,18 @@ Checked on a **Pixel 7** only. This application runs on [Google Play Services fo
 
 Hellmet is made for Gear VR and Oculus Go games. Quest games are an extra, and an early one.
 
-With 0.17 many free Quest games, made with VrApi or OpenXR (among them games built with Unity, Unreal and Godot), **show their picture at about 90 frames a second on a Pixel 7**. This was checked on a desk, on the phone's screen: **they have not been played in the headset yet.** Meta and Samsung have nothing to do with this and do not support it. [Which games were tried](docs/games.md#quest-games-desk-checks).
+Since 0.17 many free Quest games, made with VrApi or OpenXR (among them games built with Unity, Unreal and Godot), **show their picture at about 90 frames a second on a Pixel 7**. This was checked on a desk, on the phone's screen: **they have not been played in the headset yet.** Meta and Samsung have nothing to do with this and do not support it. [Which games were tried](docs/games.md#quest-games-desk-checks).
 
 - Some games close at once on anything but a Quest. They need a **VR copy**: Hellmet makes it on the phone and leaves the original as it is. It does not offer the copy for every game that needs it yet.
 - **No hand tracking and no passthrough.** Games that need them are of no use here.
 - Some do not start, show a black screen, stay on loading or stop at an account sign-in.
-- Play with a [Joy-Con](#joy-con) pair, a Gear VR Controller or a gamepad. Holding B on the right Joy-Con opens Hellmet's own menu, so a game that wants B held does not get it.
+- Play with a [Joy-Con](#joy-con) pair, a Gear VR Controller or a gamepad. With Joy-Con B belongs to the game; Hellmet's menu opens when you hold Home.
+- Joy-Con give only the rotation of the hands. Games where you move your hands through space, such as shooting a bow, are **not playable** with them.
 
 ## Features
 
 - 3D VR shell: home, games, apps, settings; control by gaze, touchpad or controller ray.
-- Menu over any game (long Back or short Home): recenter (the big middle button: look straight ahead and press), screenshot, volume, brightness, exit.
+- Menu over any game (long Back or short Home on the headset, Home held on the right Joy-Con): recenter (the big middle button: look straight ahead and press), screenshot, volume, brightness, exit.
 - Low-latency head tracking.
 - Headset touchpad, Back and Home buttons, side volume keys.
 - Old VR games built on the Oculus Mobile SDK (VrApi) and VR video players such as SKYBOX (if the phone can run them).
@@ -120,10 +129,11 @@ With 0.17 many free Quest games, made with VrApi or OpenXR (among them games bui
 | Button | Gear VR and Go games | Quest games |
 |---|---|---|
 | A, B, X, Y | as printed | A and Y are A, B and X are B |
-| Plus / minus | Start / Back | the game's menu |
+| Plus / minus | Start / Back | the game's own menu |
 | ZL, ZR | triggers | triggers |
-| Home, in a game | short: out to Hellmet; 1 second: the game straight ahead | the same |
-| L + R, held | ray reset | ray reset |
+| Home, in a game | once: out to Hellmet; twice: the scene straight ahead; held: Hellmet's menu | the same |
+| Home, in Hellmet | once: back into the game you left; twice or held: straight ahead | the same |
+| L + R | ray reset | straightens the controllers only, the scene stays: hold 1 second or press twice (Beat Saber: hold) |
 
 ### Why do Joy-Con drift to the side in VR?
 The sabres or rays slowly turn away or cross after a few minutes. **This is a limit of the Joy-Con's own motion sensor. Hellmet can reduce it, but not remove it.**
@@ -196,6 +206,7 @@ All changes: [CHANGELOG](CHANGELOG.md).
 
 - Quest games are only an experiment, and many will not start: [details](#quest-games-an-experiment).
 - Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
+- Joy-Con give only rotation: games that need the hands moved through space, such as bows, are not playable with them.
 - Android 17: the movement of Joy-Con needs the big screen connection and Wi-Fi; not checked with real Joy-Con.
 - Versions since 0.13 have not been run on iQOO Neo3 yet; on Pixel 8 Pro only the no-cable mode was tried. Lens fitting by gamepad and the last changes of 0.14 were checked on the desk only, not in the headset.
 - Player: 3D discs show no subtitles of their own yet; some 4K films stand still for a few seconds after a jump.
