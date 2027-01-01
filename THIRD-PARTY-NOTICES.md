@@ -16,6 +16,8 @@ The authors of the lists have nothing to do with Hellmet and do not endorse it.
 ## Program libraries
 
 - AndroidX WebKit (androidx.webkit). Copyright The Android Open Source Project. Apache License 2.0
+- ARCore SDK for Android (com.google.ar:core 1.58.0: classes and libarcore_sdk libraries, unchanged). Copyright Google LLC. Governed by the [ARCore Additional Terms of Service](https://developers.google.com/ar/develop/terms), not by an open licence. Google Play Services for AR itself is not included
+- OpenXR headers (interface definitions compiled into libhellmetxr.so). Copyright (c) 2017-2025 The Khronos Group Inc. https://github.com/KhronosGroup/OpenXR-SDK  Apache License 2.0 (or MIT)
 - apksig. Copyright The Android Open Source Project. Apache License 2.0
 - AndroidHiddenApiBypass. Copyright LSPosed. https://github.com/LSPosed/AndroidHiddenApiBypass  Apache License 2.0
 - libadb-android. Copyright 2021 Muntashir Al-Islam. https://github.com/MuntashirAkon/libadb-android  Used under the Apache License 2.0

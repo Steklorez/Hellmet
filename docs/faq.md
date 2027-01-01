@@ -19,6 +19,9 @@ Not for the shell, 64-bit games and ordinary apps. Root is only needed to run **
 ### Can I run Oculus Go games?
 Many of them. For every game you can choose whether Hellmet introduces itself as a Gear VR or an Oculus Go. Without a controller the headset touchpad takes its place where the game allows it. See the [list](games.md).
 
+### Can I play Quest games?
+Only as an experiment. Many free ones, made with VrApi or OpenXR, show their picture on a Pixel 7; this was checked on a desk, not played in the headset. There is no hand tracking or passthrough, some need a VR copy, some do not start. Meta does not support this. [Details](https://github.com/Steklorez/Hellmet#quest-games-an-experiment).
+
 ### Does the Gear VR Controller work?
 Yes, over Bluetooth: *Settings → Gear VR Controller*, hold Home for 3 seconds. The new motion handling is experimental.
 
@@ -32,7 +35,7 @@ The sabres or rays slowly turn away or cross after a few minutes. **This is a li
 **What helps:** hold L + R with both hands pointing straight ahead: this resets the ray. Before playing, warm the controllers in your hands for a couple of minutes, then leave them still on a table for 10 seconds.
 
 ### Can I play PC VR games?
-The ALVR and VRidge clients open and wait for a PC server, but streaming a game has not been tested. The headset only senses turning, not moving through the room.
+The ALVR and VRidge clients open and wait for a PC server, but streaming a game has not been tested. Moving through the room by the phone's camera works only in games on the phone, not in PC games.
 
 ### Can I watch YouTube or films?
 Yes: films in the built-in player (Files tab), YouTube in the browser of the shell, in VR players such as SKYBOX if your phone can run them, or in ordinary Android apps on the big virtual screen. The big screen can also show 3D films (side by side or over-under): hold Back → *Screen* → *3D*.
@@ -44,7 +47,7 @@ Samsung phones flash the screen for a very short time in headset mode. Other pho
 Do not install it over the original Gear VR software. It uses the same package name, because games look for it, and would replace the original driver.
 
 ### Why does it want the camera, the microphone and notifications?
-To show you the room, to type by voice and to show notifications in the headset. You can say no to each. Speech is recognised by the phone's own service, usually Google. [Details](https://github.com/Steklorez/Hellmet#what-the-new-features-see).
+To show you the room, to follow your steps in Quest games if you turn that on, to type by voice and to show notifications in the headset. You can say no to each. Speech is recognised by the phone's own service, usually Google. [Details](https://github.com/Steklorez/Hellmet#what-the-new-features-see).
 
 ### Does Hellmet collect data?
 For the author, only if you agree. Hellmet asks once whether it may send one anonymous record a day: Hellmet version, phone model, Android version and a few similar facts. No list of games, no times, no place, no files. Nothing is sent before you press "Send", and you can switch it off at any time. [Full text](https://github.com/Steklorez/Hellmet#anonymous-statistics).

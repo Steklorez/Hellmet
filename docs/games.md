@@ -32,6 +32,18 @@ A Night Sky · Affected · Angry Birds VR · Apollo 11 · Augmented Empire · Ba
 
 **Video and tools:** SKYBOX VR Player · Pigasus · YouTube VR · GizmoVR · Firefox Reality · Moonlight for Go · ALVR and VRidge clients (need a PC server)
 
+## Quest games (desk checks)
+
+An [experiment](https://github.com/Steklorez/Hellmet#quest-games-an-experiment) in 0.17, on a Pixel 7. **The picture was seen on the phone's screen without a headset. These games were not played in the headset.**
+
+| Game | Seen |
+|---|---|
+| Open Saber (OpenXR) | A song played with simulated controllers |
+| QuakeQuest, shareware data (OpenXR) | A level; walking and shooting with simulated controls |
+| Tea For God demo (OpenXR) | Menus with simulated controls; no level started |
+| Blobby Tennis, Fast Formula, PHIN, Fugitive 3D, Discovery Lite (VrApi) | Picture or menu; controls not tried |
+| Mine Souls 3 (VrApi) | Picture in a level, as a VR copy |
+
 ## Reported by users
 
 Not checked by us.

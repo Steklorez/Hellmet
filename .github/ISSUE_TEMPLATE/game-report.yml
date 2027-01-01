@@ -12,7 +12,7 @@ body:
     validations: {required: true}
   - type: input
     id: hellmet
-    attributes: {label: "Hellmet version / Версия Hellmet", placeholder: "0.10 beta"}
+    attributes: {label: "Hellmet version / Версия Hellmet", placeholder: "0.17 beta"}
     validations: {required: true}
   - type: dropdown
     id: result

@@ -1,5 +1,15 @@
 # Changelog / Список изменений
 
+## 0.17 beta — 2027-01-01
+- Движение по комнате (проба): в играх для Quest видны шаги, наклоны и приседания, за местом головы следит камера телефона через Google ARCore. Включается только после вашего «Да». Проверено только на Pixel 7; телефон греется сильнее, возможны небольшие рывки
+- Joy-Con: короткий урок при первом подключении; Hellmet учится на сбросах луча и поправляет увод. Home в игре: коротко – выход в Hellmet, держать – игра прямо
+- Игры для Quest (проба): многие бесплатные игры на VrApi и OpenXR (Unity, Unreal, Godot) показывают картинку на Pixel 7, около 90 кадров в секунду. Проверено на столе, не в шлеме; некоторым нужна VR-копия, некоторые не запускаются; отслеживания рук нет
+- После обновления окно один раз рассказывает, что нового и как поддержать проект; добавились GitHub Sponsors и itch.io
+- Ровнее кадры, когда телефон не успевает; на паузе без шлема телефон может заснуть; служба кнопок шлема включается снова после сбоя
+- Android 17: движение Joy-Con через подключение показа программ, с настоящими Joy-Con не проверено
+
+*Room movement (experimental): Quest games follow your steps, leaning and crouching, the phone's camera tracks your head through Google ARCore. Off until you say yes. Checked on a Pixel 7 only; the phone gets warmer and slight jerks are possible. Joy-Con: a short first lesson; Hellmet learns from your ray resets and corrects the drift; Home in a game: short = out to Hellmet, held = the game straight ahead. Quest games (experimental): many free ones with VrApi or OpenXR (Unity, Unreal, Godot) show their picture on a Pixel 7 at about 90 frames a second; checked on the desk, not in the headset; some need a VR copy, some do not start; no hand tracking. After the update a window shows once what is new and how to support the project; GitHub Sponsors and itch.io were added. Steadier frames when the phone cannot keep up; the phone may sleep on pause with the headset off; the headset buttons service comes back after a crash. Android 17: movement of Joy-Con through the big screen connection, not checked with real Joy-Con.*
+
 ## 0.16.7 beta — 2026-12-30
 - Joy-Con: сабли и лучи меньше уводит в сторону. Hellmet учитывает прогрев датчика в руке и учится на сбросах луча, отдельно для каждого джойстика
 - Журнал на телефоне не больше 3 МБ

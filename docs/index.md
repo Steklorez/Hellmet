@@ -9,6 +9,7 @@ Samsung stopped supporting the Gear VR and Oculus closed its servers. **Hellmet*
 [**⬇ Download Hellmet**](https://github.com/Steklorez/Hellmet/releases) · [Русская версия](ru/index.md)
 
 - Old **Oculus Gear VR games** (Oculus Mobile SDK / VrApi) and **Oculus Go apps**
+- An experiment: many free **Quest games** show a picture, checked on a desk only ([details](https://github.com/Steklorez/Hellmet#quest-games-an-experiment))
 - The headset's own tracker, touchpad, Back, Home and volume keys
 - **No Gear VR? Any box with lenses works too:** the phone's own sensors follow your head
 - **SteamVR games from your PC** with the optional ALVR Client app: [set-up guide](pc-vr.html)
@@ -26,6 +27,6 @@ Samsung stopped supporting the Gear VR and Oculus closed its servers. **Hellmet*
 - [Questions and answers](faq.md)
 - [How it works](how-it-works.md)
 
-Tested on Google Pixel 7, Google Pixel 8 Pro (earlier versions) and iQOO Neo3 (earlier versions). Tried another phone? [Tell us how it went](https://github.com/Steklorez/Hellmet/issues/new/choose).
+Tested on Google Pixel 7, Google Pixel 8 Pro (earlier versions) and iQOO Neo3 (earlier versions). Like it? [Support the project](https://github.com/Steklorez/Hellmet#support-the-project). Tried another phone? [Tell us how it went](https://github.com/Steklorez/Hellmet/issues/new/choose).
 
 *Independent project, not affiliated with Samsung, Meta or Oculus. Games are not included.*

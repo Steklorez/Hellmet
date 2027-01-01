@@ -1,6 +1,3 @@
-> [!NOTE]
-> **Since 0.10 `SystemActivities` contains Hellmet's own fonts, icons and sounds** instead of the Meta / Oculus files. Games that used to ask for a "system update" or showed menus without text should now start. Checked with several games; if you see a menu without text, please report it in the [Hellmet thread on 4PDA](https://4pda.to/forum/index.php?showtopic=1132115&view=findpost&p=146602471) (in Russian).
-
 <p align="center"><img src="assets/hellmet-logo.png" width="520" alt="Hellmet"></p>
 
 <h1 align="center">Hellmet</h1>
@@ -8,28 +5,31 @@
 **English** | [Русский](README.ru.md)
 
 **Use a Samsung Gear VR (SM-R324) headset on Pixel and other non-Samsung Android phones, without any Samsung software.**
+Hellmet is a free driver and VR shell: put the phone into the headset and play your old Oculus Gear VR games, watch films, browse.
+
+> This is an independent, unofficial project. It is not affiliated with Samsung, Meta or Oculus.
+
+### [⬇ Download Hellmet (APK)](https://github.com/Steklorez/Hellmet/releases)
+### [🛒 Hellmet on itch.io: name your own price (from $0)](https://steklorez.itch.io/hellmet)
 
 [![Latest release](https://img.shields.io/github/v/release/Steklorez/Hellmet?include_prereleases)](https://github.com/Steklorez/Hellmet/releases)
 [![Downloads](https://img.shields.io/github/downloads/Steklorez/Hellmet/total)](https://github.com/Steklorez/Hellmet/releases)
 
-### [🛒 Hellmet on itch.io: name your own price (from $0)](https://steklorez.itch.io/hellmet)
+[What you need](#what-you-need) · [Install](#installation) · [New in 0.17](#new-in-017) · [Quest games](#quest-games-an-experiment) · [What does not work](#known-limitations) · [FAQ](#faq) · [Support](#support-the-project)
 
-### [⬇ Download Hellmet (APK)](https://github.com/Steklorez/Hellmet/releases)
+<p align="center"><img src="assets/overview.png" width="900" alt="Hellmet home page, list of games, menu over a game and settings"></p>
 
-<p align="center"><img src="assets/overview.png" width="900" alt="Hellmet screenshots"></p>
-
-<p align="center"><sub>Hellmet 0.10 on a Pixel 7 (the language follows the phone). Hellmet shows the games installed on your phone; games are not included. How it works: install Hellmet → insert the phone into the headset → pick games with gaze and touchpad → play in VR.</sub></p>
-
-Hellmet is a driver that makes the **Samsung Gear VR SM-R324** headset work on **non-Samsung Android phones** (Pixel, iQOO and other Android devices). On a Samsung phone the headset needs Samsung's own software stack plus the Oculus runtime; Hellmet replaces it with an independent implementation, so you can run **Gear VR on a Pixel** and other phones, and play old **Oculus Gear VR games** built on the **Oculus Mobile SDK (VrApi)**.
-
-> This is an independent, unofficial project. It is not affiliated with Samsung, Meta or Oculus.
+<p align="center"><sub>Hellmet 0.10 on a Pixel 7 (the language follows the phone). It shows the games installed on your phone; games are not included.</sub></p>
 
 **Guides:** [Installation](docs/install.md) · [Game compatibility](docs/games.md) · [Questions and answers](docs/faq.md) · [How it works](docs/how-it-works.md)
 
-> [!IMPORTANT]
-> **Update from 0.12 or older.** Up to 0.12 Hellmet could press "Allow" in the permission question of any app, even without the headset, and wrote notification texts into its log. Found in the code, no known case. After updating, look through the permission manager in your phone's settings. [What was wrong](CHANGELOG.md).
+## What you need
 
-## No Gear VR headset?
+- A **Samsung Gear VR SM-R324** headset, or [any box with lenses](#no-gear-vr-headset).
+- An **Android 8.1+** phone. For the Gear VR: USB-C with USB OTG (host mode), and a phone that fits the headset.
+- **Your own games.** 64-bit phones run 64-bit games. Old 32-bit games need a phone with 32-bit support (for example Android 13 or lower) or a special rooted setup.
+
+### No Gear VR headset?
 
 Hellmet works without one: **any box with lenses** will do, such as Cardboard or a "VR Box".
 
@@ -38,7 +38,108 @@ Hellmet works without one: **any box with lenses** will do, such as Cardboard or
 3. Control it by touching the screen, with a Bluetooth gamepad, or by looking.
 4. Fit the picture to your lenses once, in the Hellmet settings.
 
-## New in 0.16
+The no-cable mode needs a gyroscope in the phone; it has been tried so far only with the phone in a Gear VR.
+
+## Installation
+
+1. Download the APKs from [Releases](https://github.com/Steklorez/Hellmet/releases) and install **`1-Hellmet`, `2-Hellmet-Horizon`, `3-Hellmet-SystemActivities`**, in this order. Allow installs from unknown sources; some phones ask you to tick "I understand..." first. `4-ALVR-Client` is only for games from a PC.
+2. Open Hellmet on the phone, allow what it asks for, and in the accessibility settings switch on **"Hellmet: headset buttons"** (for the headset buttons and for closing system dialogs).
+3. Put the phone into the headset (switch OTG on first, if your phone has such a switch). Allow access to the USB device.
+4. In the shell open *Settings → Headset test and set-up* and check the picture and the buttons.
+
+Updating: install the new APKs over the old ones, without uninstalling. Close the big screen first.
+
+**Do not install it on a Samsung phone that has the original Gear VR software:** Hellmet would replace the original driver.
+
+> [!IMPORTANT]
+> **Update from 0.12 or older.** Up to 0.12 Hellmet could press "Allow" in the permission question of any app, even without the headset, and wrote notification texts into its log. Found in the code, no known case. After updating, look through the permission manager in your phone's settings. [What was wrong](CHANGELOG.md).
+
+<details>
+<summary><b>Play Protect blocks the installation</b></summary>
+
+Google warns about any app from outside Google Play that asks for notification and accessibility access. Hellmet needs them to show notifications in VR and to use the headset buttons. It never saves your notifications or messages or sends them anywhere.
+
+If you trust Hellmet, pause Play Protect (Google Play → your picture → Play Protect → settings), install it and turn Play Protect back on. This is at your own risk. To be extra safe, use a spare phone without personal data or bank apps.
+
+</details>
+
+## New in 0.17
+
+- 🚶 **Room movement (experimental):** Quest games follow your steps, leaning and crouching by the phone's rear camera. Off until you say yes. You cannot see the real room: clear the space first, and stop if you feel unwell. [Room movement](#room-movement).
+- 🎓 **Joy-Con:** a short lesson when they are first connected; Hellmet learns from your ray resets and corrects the drift.
+- 🏠 **Joy-Con Home in a game:** short = out to Hellmet, held for a second = the game straight ahead.
+- 🧪 **OpenXR games:** a first try. Many free Quest games show a picture; they were not played in the headset. [Quest games](#quest-games-an-experiment).
+
+### Room movement
+Checked on a **Pixel 7** only. This application runs on [Google Play Services for AR](https://play.google.com/store/apps/details?id=com.google.ar.core) (ARCore), which is provided by Google and governed by the [Google Privacy Policy](https://policies.google.com/privacy).
+
+- You need a 64-bit phone that [supports ARCore](https://developers.google.com/ar/devices), Google Play Services for AR and the camera permission. Without them games run as before.
+- The phone gets warmer; after some minutes the game may drop to 60 frames a second. Slight jerks are possible, and it may cause discomfort.
+- It needs light: in a dark room the camera sees nothing.
+- To change your answer: *More* on the game's card → *Room*, or *Settings* → *Room movement*.
+
+## Quest games (an experiment)
+
+Hellmet is made for Gear VR and Oculus Go games. Quest games are an extra, and an early one.
+
+With 0.17 many free Quest games, made with VrApi or OpenXR (among them games built with Unity, Unreal and Godot), **show their picture at about 90 frames a second on a Pixel 7**. This was checked on a desk, on the phone's screen: **they have not been played in the headset yet.** Meta and Samsung have nothing to do with this and do not support it. [Which games were tried](docs/games.md#quest-games-desk-checks).
+
+- Some games close at once on anything but a Quest. They need a **VR copy**: Hellmet makes it on the phone and leaves the original as it is. It does not offer the copy for every game that needs it yet.
+- **No hand tracking and no passthrough.** Games that need them are of no use here.
+- Some do not start, show a black screen, stay on loading or stop at an account sign-in.
+- Play with a [Joy-Con](#joy-con) pair, a Gear VR Controller or a gamepad. Holding B on the right Joy-Con opens Hellmet's own menu, so a game that wants B held does not get it.
+
+## Features
+
+- 3D VR shell: home, games, apps, settings; control by gaze, touchpad or controller ray.
+- Menu over any game (long Back or short Home): recenter (the big middle button: look straight ahead and press), screenshot, volume, brightness, exit.
+- Low-latency head tracking.
+- Headset touchpad, Back and Home buttons, side volume keys.
+- Old VR games built on the Oculus Mobile SDK (VrApi) and VR video players such as SKYBOX (if the phone can run them).
+- Built-in film player and Files: films from the phone and from the home network, 2D, 3D, 180°, 360°, 3D disc images.
+- Regular 2D Android apps and 3D films (side by side, over-under) on a "big screen".
+- Browser: bookmarks, history, full-screen, 180° and 360° video, ad blocking by public filter lists.
+- View of the room through the phone's camera, notifications as cards, voice typing.
+- Lying-down mode and a check whether the phone suits the headset.
+- Oculus Go apps: without a controller the headset touchpad takes its place.
+- Gear VR Controller (connects over Bluetooth LE from the settings); the new motion handling is experimental.
+- Nintendo Joy-Con as two hands in Quest games, as one gamepad in ordinary games; DualShock 4 as a pointer.
+- Gamepads.
+- Without a headset cable: the phone's own sensors follow your head (Cardboard and similar viewers).
+- SteamVR games from your PC with the optional ALVR Client app: [set-up](https://steklorez.github.io/Hellmet/pc-vr.html) (not tested through to a running game).
+- Experiments: Quest games, and room movement by the phone's camera in them.
+- Lens and picture-size setup, plus a headset test scene.
+
+## Joy-Con
+
+1. Pair both controllers with the phone over Bluetooth.
+2. Open Hellmet in the headset and agree to call the phone "Nintendo". Without this the hand lags. The old name can be brought back in the list of controllers.
+3. Reconnect the controllers: press the small round button on the side briefly, then any other button.
+4. Put both on a table for about 10 seconds with the headset on.
+
+| Button | Gear VR and Go games | Quest games |
+|---|---|---|
+| A, B, X, Y | as printed | A and Y are A, B and X are B |
+| Plus / minus | Start / Back | the game's menu |
+| ZL, ZR | triggers | triggers |
+| Home, in a game | short: out to Hellmet; 1 second: the game straight ahead | the same |
+| L + R, held | ray reset | ray reset |
+
+### Why do Joy-Con drift to the side in VR?
+The sabres or rays slowly turn away or cross after a few minutes. **This is a limit of the Joy-Con's own motion sensor. Hellmet can reduce it, but not remove it.**
+
+- The motion sensor in a Joy-Con (by its data an [LSM6DS3](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering/blob/master/imu_sensor_notes.md)) has a zero point that moves as it warms up, for example in your hand. The maker of these sensors gives [about 0.05° per second for every °C](https://community.st.com/mems-sensors-48/temperature-impact-over-gyroscope-zero-level-offset-36502), so a few degrees of warmth can turn the ray by several degrees a minute.
+- A Joy-Con has no compass, so nothing tells it where "straight ahead" is. Other programs [see the same drift](https://github.com/matiaspalmac/everything-imu), and people who use Joy-Con for VR [write about resetting every 5 minutes](https://steamcommunity.com/app/1366950/discussions/0/3039354010654873086).
+- Controllers made for VR are corrected all the time by cameras. A Joy-Con is not.
+
+**What helps:** hold L + R with both hands pointing straight ahead: this resets the ray. Before playing, warm the controllers in your hands for a couple of minutes, then leave them still on a table for 10 seconds. Lay them down again right after playing: a new pair drifts clearly in its first game, and this is how Hellmet learns its warm zero.
+
+## Older versions
+
+<details>
+<summary><b>What came in 0.13 to 0.16</b></summary>
+
+### New in 0.16
 
 - 🕹 **Joy-Con as two hands:** the left and right Nintendo Switch controllers in Quest games such as Beat Saber, sticks included.
 - 🎮 **DualShock 4 as a pointer:** aim the ray with the gamepad itself. You can connect two controllers and choose the main one.
@@ -51,37 +152,14 @@ Hellmet works without one: **any box with lenses** will do, such as Cardboard or
 - 🕹 **0.16.2:** Joy-Con work in ordinary games too, both together as one gamepad (Minecraft, Pinball FX2 VR). [How to prepare Joy-Con](#joy-con), [why they drift](#why-do-joy-con-drift-to-the-side-in-vr).
 - 🔧 **0.16.1:** the menu no longer freezes when the headset is plugged in with a Joy-Con or a gyroscope gamepad switched on; Joy-Con lag and drift less; you can choose the buttons that reset the ray.
 
-## Joy-Con
-1. Pair both controllers with the phone over Bluetooth.
-2. Open Hellmet in the headset and agree to call the phone "Nintendo". Without this the hand lags. The old name can be brought back in the list of controllers.
-3. Reconnect the controllers: press the small round button on the side briefly, then any other button.
-4. Put both on a table for about 10 seconds with the headset on.
-
-| Button | Gear VR and Go games | Quest games |
-|---|---|---|
-| A, B, X, Y | as printed | A and Y are A, B and X are B |
-| Plus / minus | Start / Back | the game's menu |
-| ZL, ZR | triggers | triggers |
-| Home | Hellmet menu, 1 second resets the direction | the same |
-| L + R, held | ray reset | ray reset |
-
-### Why do Joy-Con drift to the side in VR?
-The sabres or rays slowly turn away or cross after a few minutes. **This is a limit of the Joy-Con's own motion sensor. Hellmet can reduce it, but not remove it.**
-
-- The motion sensor in a Joy-Con (by its data an [LSM6DS3](https://github.com/dekuNukem/Nintendo_Switch_Reverse_Engineering/blob/master/imu_sensor_notes.md)) has a zero point that moves as it warms up, for example in your hand. The maker of these sensors gives [about 0.05° per second for every °C](https://community.st.com/mems-sensors-48/temperature-impact-over-gyroscope-zero-level-offset-36502), so a few degrees of warmth can turn the ray by several degrees a minute.
-- A Joy-Con has no compass, so nothing tells it where "straight ahead" is. Other programs [see the same drift](https://github.com/matiaspalmac/everything-imu), and people who use Joy-Con for VR [write about resetting every 5 minutes](https://steamcommunity.com/app/1366950/discussions/0/3039354010654873086).
-- Controllers made for VR are corrected all the time by cameras. A Joy-Con is not.
-
-**What helps:** hold L + R with both hands pointing straight ahead: this resets the ray. Before playing, warm the controllers in your hands for a couple of minutes, then leave them still on a table for 10 seconds.
-
-## New in 0.15
+### New in 0.15
 
 - 📱 **No cable:** Hellmet follows your head with the phone's own sensors. For Cardboard and similar viewers, or a Gear VR with the phone not plugged in. Control by touching the screen, a Bluetooth gamepad, or by looking.
 - 🔍 **Fit the picture to your lenses** by gamepad; the setting for Gear VR stays as it is.
 - 🎨 **New phone screens** in the style of the headset menu.
 - 🧾 **Crash records:** the last 20, only on your phone until you share one.
 
-## New in 0.14
+### New in 0.14
 
 Many old VR players no longer start on new phones: they are 32-bit, and the phones are 64-bit only. So Hellmet now brings its own.
 
@@ -92,7 +170,7 @@ Many old VR players no longer start on new phones: they are 32-bit, and the phon
 - 🎮 **Player and Files by gamepad alone.**
 - ℹ️ **About:** version and the official download link, one press on the version number.
 
-## New in 0.13
+### New in 0.13
 
 - 🌐 **A browser inside the headset:** bookmarks, history, keyboard, 180° and 360° video, ad blocking on sites.
 - 👀 **Look around without taking the headset off:** press Back twice on the home page to see the room through the phone's camera.
@@ -110,44 +188,37 @@ New permissions and data: [what the new features see](#what-the-new-features-see
 
 🎵 **Beat Saber 1.13.2 now starts** with the Gear VR Controller, in One Saber mode (so far tested only on a desk, on a Pixel 7). [How to set it up: Reddit](https://www.reddit.com/r/GearVR/comments/1yt8qqr/comment/19uoeop3cqx7m/).
 
+</details>
+
 All changes: [CHANGELOG](CHANGELOG.md).
 
-## Features
+## Known limitations
 
-- 3D VR shell: home, games, apps, settings; control by gaze, touchpad or controller ray.
-- Menu over any game (long Back or short Home): recenter (the big middle button: look straight ahead and press), screenshot, volume, brightness, exit.
-- Low-latency head tracking.
-- Headset touchpad, Back and Home buttons, side volume keys.
-- Old VR games built on the Oculus Mobile SDK (VrApi) and VR video players such as SKYBOX (if the phone can run them).
-- Built-in film player and Files: films from the phone and from the home network, 2D, 3D, 180°, 360°, 3D disc images.
-- Regular 2D Android apps and 3D films (side by side, over-under) on a "big screen".
-- Browser: bookmarks, history, full-screen, 180° and 360° video, ad blocking by public filter lists.
-- View of the room through the phone's camera, notifications as cards, voice typing.
-- Lying-down mode and a check whether the phone suits the headset.
-- Oculus Go apps: without a controller the headset touchpad takes its place.
-- Gear VR Controller (connects over Bluetooth LE from the settings); the new motion handling is experimental.
-- Gamepads.
-- Lens and picture-size setup, plus a headset test scene.
+- Quest games are only an experiment, and many will not start: [details](#quest-games-an-experiment).
+- Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
+- Android 17: the movement of Joy-Con needs the big screen connection and Wi-Fi; not checked with real Joy-Con.
+- Versions since 0.13 have not been run on iQOO Neo3 yet; on Pixel 8 Pro only the no-cable mode was tried. Lens fitting by gamepad and the last changes of 0.14 were checked on the desk only, not in the headset.
+- Player: 3D discs show no subtitles of their own yet; some 4K films stand still for a few seconds after a jump.
+- Of roughly 70 tested Gear VR and Go games, about 60 show a VR picture; some of them need a gamepad, internet/servers, game data files or PC streaming.
+- About 10 of them do not work: some use a very old built-in VR engine, some are missing data files. Results depend on the phone.
+- iQOO Neo3: the lock screen covers the game, so unlock the phone before putting it into the headset.
+- Old games do not run on 64-bit-only phones without 32-bit support.
+- The Oculus Gear VR servers are gone, so purchases and online features of games that depend on them do not work.
+- Some phones switch OTG off after some idle time or after a reboot; the headset is then not detected.
 
-## Requirements
+## FAQ
 
-- A Samsung Gear VR SM-R324 headset, or another viewer for the no-cable mode (needs a gyroscope in the phone; tried so far only in a Gear VR), and a phone with USB-C and USB OTG (host mode) support.
-- 64-bit phones run 64-bit games. Old 32-bit games need a phone with 32-bit support (for example Android 13 or lower) or a special rooted setup.
-- A modern Android version (on Android 14+ the system shows warnings about old apps; the driver dismisses them automatically inside the headset).
+**Do I need root?** No, not for the shell and 64-bit games. Root is only needed to run 32-bit games on phones without 32-bit support.
 
-## Installation
+**The touchpad and buttons do not respond.** Make sure the "Hellmet: headset buttons" service is enabled and the proximity sensor between the lenses is covered (the headset is being worn). For a test on a desk, cover it with tape.
 
-1. Download the APK from [Releases](https://github.com/Steklorez/Hellmet/releases) and install it (allow installs from unknown sources; on some phones the installer asks you to confirm "I understand..." and "Continue installation").
-2. Open the accessibility settings and enable the **"Hellmet: headset buttons"** service (it is needed for the headset buttons and for dismissing system dialogs).
-3. Insert the phone into the headset. Allow access to the USB device on first connection.
-4. For a desk test without wearing the headset, cover the proximity sensor between the lenses (for example with tape): while it is uncovered the headset stays silent and the touchpad and buttons do not work. In normal use nothing needs to be covered.
-5. For first-time setup, open "Settings" in the shell and run "Headset test and setup".
+**The headset is not detected after a reboot.** Make sure OTG is enabled and reconnect the headset.
 
-### Play Protect blocks the installation
+**Android warns that a game is old.** On Android 14 and newer it does; Hellmet closes these notices inside the headset.
 
-Google warns about any app from outside Google Play that asks for notification and accessibility access. Hellmet needs them to show notifications in VR and to use the headset buttons. It never saves your notifications or messages or sends them anywhere.
+**Where do I get games?** Hellmet does not contain or provide games.
 
-If you trust Hellmet, pause Play Protect (Google Play → your picture → Play Protect → settings), install it and turn Play Protect back on. This is at your own risk. To be extra safe, use a spare phone without personal data or bank apps.
+**Something else?** [More questions and answers](docs/faq.md), or [report a problem or your phone](https://github.com/Steklorez/Hellmet/issues/new/choose).
 
 ## What the new features see
 
@@ -158,6 +229,7 @@ Hellmet has no server of its own for any of this. You can say no to each permiss
 - **Voice typing.** The microphone is on only while the dot is lit. Speech is turned into text by the phone's own speech service, usually Google; if the phone can do it on the device, that is used first. Hellmet stores neither sound nor text.
 - **Notification cards.** With notification access Hellmet can read the phone's notifications. It uses them only while the headset is on and does not store or send the texts. The game you are in receives the card as a finished picture. In the settings you can show only the app's name or switch cards off.
 - **Room view.** The camera is on only while you look. Nothing is recorded or sent.
+- **Room movement (experimental).** The rear camera is on only in a game for which you said yes, and a notification shows it with a "Turn off" button. It goes off when you take the headset off or leave the game. Hellmet neither stores nor sends the pictures. The tracking is done by Google Play Services for AR (ARCore). Google says it collects account or device identifiers, performance data and data on how ARCore is used; according to its documentation camera video is collected only with features Hellmet does not use. Google's [Terms](https://policies.google.com/terms) and [Privacy Policy](https://policies.google.com/privacy) apply. While it is on, other apps on the phone could read where your head is (numbers, no pictures), as they could always read which way it points.
 - **Permissions of games and apps.** If you have connected the big screen, Hellmet gives a VR game access to files and media before it starts: many old games do not run without it, and in VR nobody can answer Android's question. For the microphone and the camera it asks you first, separately for each game. Location, contacts, messages, calls, calendar and the like it never gives by itself. An ordinary app on the big screen gets nothing by itself: you answer Android's question. Up to 0.12.1 Hellmet gave an opened game or app everything it asked for; those permissions stay until you take them back in the phone's settings.
 - **Files and player.** To see films on the phone Hellmet asks for access to all files; it only lists and plays what you open. Without it the films from your computer still work. The password of a computer you add is stored encrypted on the phone. Files, names and positions are not sent anywhere.
 - **New version.** Once a day Hellmet asks GitHub for the newest version number; as with any connection, GitHub sees your IP address. Nothing else is sent and nothing is downloaded by itself. You can switch it off in the settings of the VR menu.
@@ -177,54 +249,36 @@ Hellmet asks whether it may send one anonymous record a day. Nothing is sent unt
 
 Compatibility with other phones is not guaranteed.
 
-## Known limitations
-
-- Hellmet is made for Gear VR and Oculus Go games. Quest games are only an experiment, and many will not start. Newer ones mostly use OpenXR, which is not supported yet, only planned.
-- Non-Samsung screens have full persistence, so head motion can feel "rubbery". Samsung phones strobe the display in headset mode; other panels do not.
-- 0.13 to 0.16.1 have not been run on iQOO Neo3 yet; on Pixel 8 Pro only the no-cable mode was tried. Lens fitting by gamepad and the last changes of 0.14 were checked on the desk only, not in the headset.
-- Player: 3D discs show no subtitles of their own yet; some 4K films stand still for a few seconds after a jump.
-- Of roughly 70 tested games, about 60 show a VR picture; some of them need a gamepad, internet/servers, game data files or PC streaming.
-- About 10 games do not work: some use a very old built-in VR engine, some are missing data files. Results depend on the phone.
-- iQOO Neo3: the lock screen covers the game, so unlock the phone before putting it into the headset.
-- Old games do not run on 64-bit-only phones without 32-bit support.
-- The Oculus Gear VR servers are gone, so purchases and online features of games that depend on them do not work.
-- Some phones switch OTG off after some idle time or after a reboot; the headset is then not detected.
-
-<details>
-<summary><b>FAQ</b></summary>
-
-**Do I need root?** No, not for the shell and 64-bit games. Root is only needed to run 32-bit games on phones without 32-bit support.
-
-**The touchpad and buttons do not respond.** Make sure the "Hellmet: headset buttons" service is enabled and the proximity sensor between the lenses is covered (the headset is being worn).
-
-**The headset is not detected after a reboot.** Make sure OTG is enabled and reconnect the headset.
-
-**Where do I get games?** Hellmet does not contain or provide games.
-
-</details>
-
-## Legal
-
-Use only with games and apps you own legally. Pirated content is neither provided nor supported. The repository contains no Samsung or Oculus files.
-
-## Disclaimer
-
-Hellmet is not affiliated with Samsung, Meta or Oculus; all names belong to their owners. The software is provided "as is", without warranty. Use at your own risk.
-
 ## Support the project
 
 Hellmet is free and ad-free. If you want to say thanks for its development, you can make a one-off donation or subscribe. Thank you!
 
 <table align="center">
 <tr>
-<td align="center" width="220"><a href="https://yoomoney.ru/quickpay/confirm?billNumber=1M6C3GP143H.261215&quickpay-form=button"><img src="assets/qr-yoomoney.png" width="160" alt="ЮMoney QR"></a><br><b>ЮMoney</b><br><sub>card or wallet</sub><br><br><a href="https://yoomoney.ru/quickpay/confirm?billNumber=1M6C3GP143H.261215&quickpay-form=button"><img src="https://img.shields.io/badge/ЮMoney-Donate-8B3FFD?style=for-the-badge" alt="ЮMoney"></a></td>
-<td align="center" width="220"><a href="https://boosty.to/steklorez"><img src="assets/qr-boosty.png" width="160" alt="Boosty QR"></a><br><b>Boosty</b><br><sub>subscription or donation</sub><br><br><a href="https://boosty.to/steklorez"><img src="https://img.shields.io/badge/Boosty-Donate-F15F2C?style=for-the-badge&logo=boosty&logoColor=white" alt="Boosty"></a></td>
-<td align="center" width="220"><a href="https://ko-fi.com/I3I0273OYI"><img src="assets/qr-kofi.png" width="160" alt="Ko-fi QR"></a><br><b>Ko-fi</b><br><sub>one-off donation</sub><br><br><a href="https://ko-fi.com/I3I0273OYI"><img src="https://img.shields.io/badge/Ko--fi-Donate-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a></td>
+<td align="center" width="200"><a href="https://ko-fi.com/I3I0273OYI"><img src="assets/qr-kofi.png" width="140" alt="Ko-fi QR"></a><br><b>Ko-fi</b><br><sub>one-off donation</sub><br><br><a href="https://ko-fi.com/I3I0273OYI"><img src="https://img.shields.io/badge/Ko--fi-Donate-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko-fi"></a></td>
+<td align="center" width="200"><a href="https://github.com/sponsors/Steklorez"><img src="assets/qr-github.png" width="140" alt="GitHub Sponsors QR"></a><br><b>GitHub Sponsors</b><br><sub>monthly, via GitHub</sub><br><br><a href="https://github.com/sponsors/Steklorez"><img src="https://img.shields.io/badge/Sponsor-GitHub-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="GitHub Sponsors"></a></td>
+</tr>
+<tr>
+<td align="center" width="200"><a href="https://steklorez.itch.io/hellmet/purchase"><img src="assets/qr-itch.png" width="140" alt="itch.io QR"></a><br><b>itch.io</b><br><sub>pay what you want</sub><br><br><a href="https://steklorez.itch.io/hellmet/purchase"><img src="https://img.shields.io/badge/itch.io-Support-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" alt="itch.io"></a></td>
+<td align="center" width="200"><a href="https://boosty.to/steklorez"><img src="assets/qr-boosty.png" width="140" alt="Boosty QR"></a><br><b>Boosty</b><br><sub>subscription or donation</sub><br><br><a href="https://boosty.to/steklorez"><img src="https://img.shields.io/badge/Boosty-Donate-F15F2C?style=for-the-badge&logo=boosty&logoColor=white" alt="Boosty"></a></td>
+</tr>
+<tr>
+<td align="center" width="200" colspan="2"><a href="https://yoomoney.ru/quickpay/confirm?billNumber=1M6C3GP143H.261215&quickpay-form=button"><img src="assets/qr-yoomoney.png" width="140" alt="ЮMoney QR"></a><br><b>ЮMoney</b><br><sub>card or wallet (Russia)</sub><br><br><a href="https://yoomoney.ru/quickpay/confirm?billNumber=1M6C3GP143H.261215&quickpay-form=button"><img src="https://img.shields.io/badge/ЮMoney-Donate-8B3FFD?style=for-the-badge" alt="ЮMoney"></a></td>
 </tr>
 </table>
 
-<p align="center"><sub>Scan a QR code with another phone, or click the button to open the link here.</sub></p>
+<p align="center"><sub>Click a button to open the link here, or scan a QR code with another phone.</sub></p>
 
 ## Terms
 
 Free to use. You may pass on the unchanged APKs with a link to this page; changed copies and sales are not allowed. Full text: [LICENSE](LICENSE.md). Uses mpv and FFmpeg (LGPL), [sources](https://github.com/Steklorez/hellmet-media-libs/releases/tag/mpv-0.42.0-ffmpeg-9.1-1).
+
+## Legal
+
+Use only with games and apps you own legally. Pirated content is neither provided nor supported. The repository contains no Samsung or Oculus files.
+
+Since 0.10 the `SystemActivities` APK carries Hellmet's own fonts, icons and sounds instead of the Meta / Oculus files. If a game shows a menu without text, please [tell us](https://github.com/Steklorez/Hellmet/issues/new/choose).
+
+## Disclaimer
+
+Hellmet is not affiliated with Samsung, Meta or Oculus; all names belong to their owners. The software is provided "as is", without warranty. Use at your own risk.
