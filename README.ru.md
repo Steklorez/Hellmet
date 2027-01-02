@@ -257,6 +257,7 @@ Hellmet спрашивает, можно ли раз в день отправл�
 - Google Pixel 8 Pro (более ранние версии)
 - iQOO Neo3 (более ранние версии)
 - Samsung Galaxy M31s и A32 4G, без Gear VR, в очках «VR Box» ([отчёт пользователя](https://github.com/Steklorez/Hellmet/issues/5), 0.16.1)
+- Redmi Note 9 и Samsung Galaxy M31s в Gear VR SM-R324 ([отчёт пользователя](https://github.com/Steklorez/Hellmet/issues/5)). Redmi входит хорошо; M31s слишком толстый, его пришлось вставлять с силой, поэтому телефоны крупнее или толще, скорее всего, не войдут.
 
 Совместимость с другими телефонами не гарантируется.
 

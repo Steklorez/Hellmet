@@ -257,6 +257,7 @@ Hellmet asks whether it may send one anonymous record a day. Nothing is sent unt
 - Google Pixel 8 Pro (earlier versions)
 - iQOO Neo3 (earlier versions)
 - Samsung Galaxy M31s and A32 4G, without a Gear VR, in a "VR Box" ([user report](https://github.com/Steklorez/Hellmet/issues/5), 0.16.1)
+- Redmi Note 9 and Samsung Galaxy M31s in a Gear VR SM-R324 ([user report](https://github.com/Steklorez/Hellmet/issues/5)). The Redmi fits well; the M31s is too thick and had to be forced in, so phones that are bigger or thicker will probably not fit.
 
 Compatibility with other phones is not guaranteed.
 

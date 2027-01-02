@@ -52,6 +52,7 @@ Not checked by us.
 |---|---|---|
 | Gun Club 3 VR, Moon Adventure, Virtual Virtual Reality, Firefox Reality | Work | Samsung Galaxy M31s (Android 12) and A32 4G, "VR Box" without a Gear VR, Gear VR Controller, Hellmet 0.16.1 ([report](https://github.com/Steklorez/Hellmet/issues/5)) |
 | Beat Saber (version adapted for Gear VR) | Works with one controller | The same |
+| A few free Quest games from itch.io (not named) | Work; with room movement by the camera on, the game stutters | Phone not named ([report](https://github.com/Steklorez/Hellmet/issues/3)) |
 
 ## Known problems
 
